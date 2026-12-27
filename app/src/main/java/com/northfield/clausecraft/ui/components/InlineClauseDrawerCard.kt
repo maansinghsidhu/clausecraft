@@ -57,24 +57,24 @@ fun InlineClauseDrawerCard(
     onOpenAiRedline: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    val (containerColor, badgeColor, badgeTextColor, severityLabel) = when (finding.severity) {
-        RiskSeverity.SAFE -> listOf(
-            MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.35f),
-            MaterialTheme.colorScheme.secondaryContainer,
-            MaterialTheme.colorScheme.onSecondaryContainer,
-            stringResource(R.string.severity_safe),
+    val style = when (finding.severity) {
+        RiskSeverity.SAFE -> SeverityBadgeStyle(
+            containerColor = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.35f),
+            badgeColor = MaterialTheme.colorScheme.secondaryContainer,
+            badgeTextColor = MaterialTheme.colorScheme.onSecondaryContainer,
+            severityLabel = stringResource(R.string.severity_safe),
         )
-        RiskSeverity.CAUTION -> listOf(
-            MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.35f),
-            MaterialTheme.colorScheme.tertiaryContainer,
-            MaterialTheme.colorScheme.onTertiaryContainer,
-            stringResource(R.string.severity_caution),
+        RiskSeverity.CAUTION -> SeverityBadgeStyle(
+            containerColor = MaterialTheme.colorScheme.tertiaryContainer.copy(alpha = 0.35f),
+            badgeColor = MaterialTheme.colorScheme.tertiaryContainer,
+            badgeTextColor = MaterialTheme.colorScheme.onTertiaryContainer,
+            severityLabel = stringResource(R.string.severity_caution),
         )
-        RiskSeverity.TRAP -> listOf(
-            MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.4f),
-            MaterialTheme.colorScheme.errorContainer,
-            MaterialTheme.colorScheme.onErrorContainer,
-            stringResource(R.string.severity_trap),
+        RiskSeverity.TRAP -> SeverityBadgeStyle(
+            containerColor = MaterialTheme.colorScheme.errorContainer.copy(alpha = 0.4f),
+            badgeColor = MaterialTheme.colorScheme.errorContainer,
+            badgeTextColor = MaterialTheme.colorScheme.onErrorContainer,
+            severityLabel = stringResource(R.string.severity_trap),
         )
     }
 
@@ -127,12 +127,12 @@ fun InlineClauseDrawerCard(
 
                 Surface(
                     shape = RoundedCornerShape(8.dp),
-                    color = badgeColor as androidx.compose.ui.graphics.Color,
+                    color = style.badgeColor,
                 ) {
                     Text(
-                        text = severityLabel as String,
+                        text = style.severityLabel,
                         style = MaterialTheme.typography.labelSmall,
-                        color = badgeTextColor as androidx.compose.ui.graphics.Color,
+                        color = style.badgeTextColor,
                         fontWeight = FontWeight.Bold,
                         modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp),
                     )
@@ -154,7 +154,7 @@ fun InlineClauseDrawerCard(
                 ) {
                     Surface(
                         shape = RoundedCornerShape(12.dp),
-                        color = containerColor as androidx.compose.ui.graphics.Color,
+                        color = style.containerColor,
                     ) {
                         Column(
                             modifier = Modifier
@@ -251,3 +251,10 @@ fun InlineClauseDrawerCard(
         }
     }
 }
+
+private data class SeverityBadgeStyle(
+    val containerColor: androidx.compose.ui.graphics.Color,
+    val badgeColor: androidx.compose.ui.graphics.Color,
+    val badgeTextColor: androidx.compose.ui.graphics.Color,
+    val severityLabel: String,
+)

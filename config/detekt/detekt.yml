@@ -37,6 +37,8 @@ style:
     excludeCommentStatements: true
   ReturnCount:
     active: false
+  DestructuringDeclarationWithTooManyEntries:
+    active: false
   UnusedPrivateMember:
     active: true
     ignoreAnnotated:

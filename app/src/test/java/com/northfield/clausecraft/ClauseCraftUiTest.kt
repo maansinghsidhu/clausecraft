@@ -6,10 +6,12 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
 import com.northfield.clausecraft.data.billing.BillingState
 import com.northfield.clausecraft.data.local.ThemeMode
 import com.northfield.clausecraft.data.local.UserPreferences
@@ -24,8 +26,10 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
+@Config(qualifiers = "w411dp-h915dp")
 class ClauseCraftUiTest {
     @get:Rule
     val composeRule = createComposeRule()
@@ -114,6 +118,7 @@ class ClauseCraftUiTest {
 
         composeRule.onNodeWithTag("text_deal_safety_score").assertIsDisplayed()
         composeRule.onNodeWithTag("heatstrip_CL-01").assertIsDisplayed()
+        composeRule.onNodeWithTag("studio_scroll_list").performScrollToNode(hasTestTag("canvas_yield_curve"))
         composeRule.onNodeWithTag("canvas_yield_curve").assertIsDisplayed()
 
         composeRule.onNodeWithTag("btn_rev_inc").performScrollTo().performClick()

@@ -24,11 +24,9 @@ class ContractDocumentImporter(
         runCatching {
             val bytes = context.contentResolver.openInputStream(uri)?.use { stream ->
                 val raw = stream.readBytes()
-                if (raw.size > MAX_PDF_BYTES) {
-                    throw IllegalArgumentException("PDF exceeds 10 MB limit")
-                }
+                require(raw.size <= MAX_PDF_BYTES) { "PDF exceeds 10 MB limit" }
                 raw
-            } ?: throw IllegalStateException("Unable to open PDF")
+            } ?: error("Unable to open PDF")
 
             val extracted = extractReadablePdfStrings(bytes)
             val pageBitmap = renderFirstPdfPage(uri)
@@ -60,7 +58,7 @@ class ContractDocumentImporter(
             val decodeOpts = BitmapFactory.Options().apply { inSampleSize = sampleSize }
             val bitmap = context.contentResolver.openInputStream(uri)?.use {
                 BitmapFactory.decodeStream(it, null, decodeOpts)
-            } ?: throw IllegalStateException("Unable to decode selected image")
+            } ?: error("Unable to decode selected image")
 
             val out = ByteArrayOutputStream()
             bitmap.compress(Bitmap.CompressFormat.JPEG, 85, out)
@@ -77,10 +75,8 @@ class ContractDocumentImporter(
     suspend fun importPlainTextFile(uri: Uri): Result<String> = withContext(Dispatchers.IO) {
         runCatching {
             val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
-                ?: throw IllegalStateException("Unable to read file")
-            if (bytes.size > MAX_TEXT_BYTES) {
-                throw IllegalArgumentException("Import exceeds 2 MB limit")
-            }
+                ?: error("Unable to read file")
+            require(bytes.size <= MAX_TEXT_BYTES) { "Import exceeds 2 MB limit" }
             bytes.toString(Charsets.UTF_8)
         }
     }
