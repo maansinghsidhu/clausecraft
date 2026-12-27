@@ -18,7 +18,7 @@
     <string name="cd_open_heatmap">Ouvrir la carte thermique à 8 piliers</string>
     <string name="cd_open_settings">Ouvrir les paramètres du studio</string>
     <string name="cd_upgrade_pro">Passer à ClauseCraft Pro</string>
-    <string name="cd_copy_snippet">Copier l'extrait de révision</string>
+    <string name="cd_copy_snippet">Copier l\'extrait de révision</string>
     <string name="cd_expand_clause">Basculer le tiroir de clauses</string>
     <string name="cd_decrease_revisions">Réduire les révisions</string>
     <string name="cd_increase_revisions">Augmenter les révisions</string>
@@ -48,7 +48,7 @@
     <string name="shared_intent_loaded">Contraste chargé depuis le partage Android</string>
 
     <!-- Deal Safety Score & Heatstrip -->
-    <string name="deal_safety_score_label">Score de sécurité de l'accord</string>
+    <string name="deal_safety_score_label">Score de sécurité de l\'accord</string>
     <string name="score_out_of_100">%1$d / 100</string>
     <string name="grade_safe">Sécurisé pour créateur</string>
     <string name="grade_caution">Négocier les termes</string>
@@ -61,7 +61,7 @@
     <string name="yield_curve_subtitle">Glissez la courbe ou les curseurs pour tester le taux net réel</string>
     <string name="metric_effective_rate">Taux net réel</string>
     <string name="metric_worst_case_rate">Taux pire des cas</string>
-    <string name="metric_kill_fee_payout">Plancher d'indemnité de résiliation</string>
+    <string name="metric_kill_fee_payout">Plancher d\'indemnité de résiliation</string>
     <string name="metric_cash_drag">Retard de flux de trésorerie</string>
     <string name="rate_per_hour">$%1$d/h</string>
     <string name="currency_usd">$%1$d</string>
@@ -72,13 +72,13 @@
     <string name="hours_input_label">Heures estimées</string>
 
     <!-- Pillars -->
-    <string name="pillar_ip">Commande d'œuvre &amp; IP</string>
+    <string name="pillar_ip">Commande d\'œuvre &amp; IP</string>
     <string name="pillar_license">Licence perpétuelle</string>
     <string name="pillar_kill_fee">Indemnité de résiliation</string>
     <string name="pillar_net_terms">Conditions de paiement net</string>
     <string name="pillar_non_compete">Non-concurrence</string>
     <string name="pillar_revisions">Révisions illimitées</string>
-    <string name="pillar_indemnity">Plafond d'indemnisation</string>
+    <string name="pillar_indemnity">Plafond d\'indemnisation</string>
     <string name="pillar_portfolio">Droits de portfolio</string>
 
     <string name="severity_safe">SUR</string>
@@ -105,7 +105,7 @@
     <string name="vault_export_csv">Exporter en CSV</string>
     <string name="vault_export_json">Exporter en JSON</string>
     <string name="vault_import_json">Importer JSON</string>
-    <string name="vault_load_deal">Charger l'accord</string>
+    <string name="vault_load_deal">Charger l\'accord</string>
     <string name="vault_delete_deal">Supprimer</string>
     <string name="vault_saved_snackbar">Accord enregistré dans le coffre ClauseCraft</string>
 
@@ -118,7 +118,7 @@
     <string name="ai_export_pdf_button">Exporter mémo PDF de marque</string>
     <string name="ai_export_docx_md_button">Exporter Markdown compatible DOCX</string>
     <string name="ai_pro_gate_title">Fonction Pro : Révision IA &amp; mémo PDF</string>
-    <string name="ai_pro_gate_body">Générez des clauses d'exclusion IP, des indemnités de résiliation et des mémos clients.</string>
+    <string name="ai_pro_gate_body">Générez des clauses d\'exclusion IP, des indemnités de résiliation et des mémos clients.</string>
 
     <!-- Paywall Sheet -->
     <string name="paywall_title">ClauseCraft Pro Studio</string>
@@ -142,14 +142,14 @@
     <string name="theme_light">Clair</string>
     <string name="theme_dark">Sombre</string>
     <string name="settings_dynamic_color">Couleur dynamique Material You</string>
-    <string name="settings_language_label">Langue de l'application</string>
+    <string name="settings_language_label">Langue de l\'application</string>
     <string name="language_system">Par défaut du système</string>
     <string name="settings_cloud_sync_title">Coffre cloud multi-appareil optionnel</string>
     <string name="settings_cloud_sync_subtitle">Connectez-vous avec Google pour synchroniser vos contrats Pro via Firebase.</string>
     <string name="settings_sign_in_google">Se connecter avec Google</string>
     <string name="settings_sign_out">Se déconnecter</string>
     <string name="settings_sync_now">Synchroniser le coffre</string>
-    <string name="settings_debug_pro_preview">Déboguer l'aperçu QA / Pro</string>
+    <string name="settings_debug_pro_preview">Déboguer l\'aperçu QA / Pro</string>
     <string name="settings_privacy_policy">Politique de confidentialité</string>
     <string name="settings_legal_disclaimer">Évaluation indicative des risques contractuels — aucun avis juridique.</string>
     <string name="status_empty_contract">Saisissez ou importez un texte de contrat pour analyser les 8 piliers.</string>
