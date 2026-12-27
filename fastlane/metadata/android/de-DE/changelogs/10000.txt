@@ -1,0 +1,5 @@
+Erster kommerzieller Release (1.0.0):
+- 100% Offline 8-Säulen-Vertragsscanner
+- Interaktiver Honorarsimulator und Risiko-Heatstrip
+- Android-Teilen-PDF-Import & Glance-Fristen-Widget
+- Pro Gemini 2.5 Flash strukturierte Redlines & PDF-Export

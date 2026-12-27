@@ -1,0 +1,16 @@
+Individua cessioni di proprietà intellettuale (IP), clausole di whitelisting perpetuo, penali di recesso mancanti e trappole di revisioni illimitate prima di firmare.
+
+ClauseCraft è uno scanner di contratti per freelance e analizzatore di clausole IP pensato per creator UGC, designer, sviluppatori software e consulenti.
+
+STUDIO OFFLINE GRATUITO (ZERO LOGIN OBBLIGATORIO, ZERO PUBBLICITÀ)
+• Scheda rischi a 8 pilastri: analizza clausole Work-for-Hire e trasferimento IP, licenze perpetue royalty-free, presenza di penale di recesso (kill fee), termini di pagamento Net-15/30/60, esclusiva di categoria, revisioni illimitate, limiti di manleva e diritti di portfolio.
+• Curva di resa Scope-Creep interattiva: trascina i cicli di revisione o i giorni di pagamento netto per vedere come i feedback extra riducono la tua tariffa oraria effettiva.
+• Mappa rischi e riquadro clausole inline: esamina subito gli estratti segnalati e copia contro-clausole chiare con un tocco.
+• Condivisione Android e widget Glance: invia PDF o testi direttamente da Gmail, Slack o Drive e monitora le scadenze Net-30 e le penali di recesso dalla schermata Home.
+
+CLAUSECRAFT PRO
+• Redline multimodale Gemini 2.5 Flash: genera clausole strutturate di riserva IP, inserimenti di penale di recesso, limiti alle revisioni e addenda per interessi di mora Net-15 da testo incollato, PDF o screenshot.
+• Esportazione di memo PDF personalizzati per i clienti e pacchetti Markdown pronti per DOCX.
+• Matrice storica di confronto termini clienti e sincronizzazione facoltativa su Google Cloud Vault.
+
+Valutazione puramente informativa del rischio contrattuale — non costituisce consulenza legale.

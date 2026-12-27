@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">استوديو مخاطر اتفاقيات عدم الإفصاح والملكية الفكرية</string>
+    <string name="shortcut_scan_short">فحص العقد</string>
+    <string name="shortcut_scan_long">فحص عقد أو اتفاقية عدم إفصاح</string>
+    <string name="shortcut_sim_short">محاكي الأسعار</string>
+    <string name="shortcut_sim_long">فتح محاكي أسعار زحف النطاق</string>
+    <string name="widget_description">تتبع المواعيد النهائية للعقود المعلقة صافي-30 ورسوم الإلغاء</string>
+    <string name="widget_title">مواعيد ClauseCraft النهائية</string>
+    <string name="widget_empty">لا توجد عقود محفوظة بعد. انقر لفحص اتفاقية عدم إفصاح أو بيان عمل.</string>
+    <string name="widget_score_badge">الدرجة %1$d</string>
+    <string name="widget_net_days">صافي-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">إلغاء %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">فتح خنة العقود</string>
+    <string name="cd_open_heatmap">فتح خريطة مخاطر الأعمدة الـ 8</string>
+    <string name="cd_open_settings">فتح إعدادات الاستوديو</string>
+    <string name="cd_upgrade_pro">الترقية إلى ClauseCraft Pro</string>
+    <string name="cd_copy_snippet">نسخ مقتطف المراجعة</string>
+    <string name="cd_expand_clause">تبديل درج البنود</string>
+    <string name="cd_decrease_revisions">تقليل المراجعات</string>
+    <string name="cd_increase_revisions">زيادة المراجعات</string>
+    <string name="cd_decrease_net_days">تقليل أيام الدفع الصافي</string>
+    <string name="cd_increase_net_days">زيادة أيام الدفع الصافي</string>
+
+    <string name="pro_badge_active">برو نشط</string>
+    <string name="pro_badge_unlock">احصل على برو</string>
+    <string name="vault_button">الخزنة</string>
+    <string name="heatmap_button">خريطة الحرارة</string>
+    <string name="scan_cta">تحليل العقد</string>
+    <string name="import_pdf_cta">استيراد PDF</string>
+    <string name="import_photo_cta">محدد الصور</string>
+    <string name="save_vault_cta">حفظ في الخزنة</string>
+    <string name="export_markdown_cta">تصدير الملخص</string>
+    <string name="ai_redline_cta">حزمة مراجعة الذكاء الاصطناعي</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">إدخال العقد واتفاقية عدم الإفصاح</string>
+    <string name="contract_title_label">عنوان الصفقة</string>
+    <string name="client_name_label">العميل / العلامة التجارية</string>
+    <string name="contract_text_label">لصق نص العقد أو اتفاقية عدم الإفصاح أو بيان العمل</string>
+    <string name="contract_text_hint">الصق البنود أو استورد ملف PDF أو لقطة شاشة من Gmail أو Slack أو Drive…</string>
+    <string name="sample_ugc_trap">فخ العلامة التجارية للمحتوى</string>
+    <string name="sample_design_sow">بيان عمل التصميم</string>
+    <string name="sample_balanced_msa">اتفاقية خدمات استوديو متوازنة</string>
+    <string name="shared_intent_loaded">تم تحميل العقد من مشاركة Android</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">نقاط أمان الصفقة</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">صانع محتوى آمن</string>
+    <string name="grade_caution">تفاوض على الشروط</string>
+    <string name="grade_trap">فخ عالي المخاطر</string>
+    <string name="risk_heatstrip_title">شريط حرارة المخاطر للأعمدة الـ 8</string>
+    <string name="risk_heatstrip_subtitle">انقر فوق أي جزء لفحص درج البنود الخاص به</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">منحنى عائد زحف النطاق</string>
+    <string name="yield_curve_subtitle">اسحب المنحنى أو عناصر تحكم الخطوات لاختبار معدل الأرباح الفعلية</string>
+    <string name="metric_effective_rate">معدل الأرباح الفعلية</string>
+    <string name="metric_worst_case_rate">معدل أسوأ الاحتمالات</string>
+    <string name="metric_kill_fee_payout">حد رسوم الإلغاء الأدنى</string>
+    <string name="metric_cash_drag">مقاومة انتظار النقد</string>
+    <string name="rate_per_hour">$%1$d/ساعة</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">المراجعات المقدرة: %1$d</string>
+    <string name="net_days_label">شروط الدفع الصافي: صافي-%1$d</string>
+    <string name="fee_input_label">رسوم المشروع ($)</string>
+    <string name="hours_input_label">الساعات المقدرة</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">العمل مقابل الأجر والملكية الفكرية</string>
+    <string name="pillar_license">ترخيص دائم</string>
+    <string name="pillar_kill_fee">رسوم الإلغاء</string>
+    <string name="pillar_net_terms">شروط الدفع الصافي</string>
+    <string name="pillar_non_compete">عدم المنافسة</string>
+    <string name="pillar_revisions">مراجعات غير محدودة</string>
+    <string name="pillar_indemnity">سقف التعويض</string>
+    <string name="pillar_portfolio">حقوق المحفظة</string>
+
+    <string name="severity_safe">آمن</string>
+    <string name="severity_caution">تنبيه</string>
+    <string name="severity_trap">فخ</string>
+    <string name="matched_excerpt_label">المقتطف المحدد</string>
+    <string name="counter_clause_label">مراجعة البند المقابل</string>
+    <string name="copy_counter_clause">نسخ المراجعة</string>
+    <string name="copied_snackbar">تم نسخ البند المقابل إلى الحافظة</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">خريطة حرارة المخاطر وإعدادات الصناعة</string>
+    <string name="industry_preset_label">مجال صانع المحتوى</string>
+    <string name="preset_ugc">صانع محتوى UGC</string>
+    <string name="preset_design">استوديو تصميم</string>
+    <string name="preset_software">برمجيات</string>
+    <string name="preset_consulting">استشارات</string>
+    <string name="comparison_matrix_title">مصفوفة شروط العملاء التاريخية (برو)</string>
+    <string name="comparison_unlock_hint">افتح Pro لمقارنة العقود المحفوظة جنباً إلى جنب.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">خزنة العقود والمواعيد النهائية</string>
+    <string name="vault_empty">لا توجد عقود محفوظة بعد. احفظ الفحص النشط لتتبع المواعيد النهائية لصافي-30.</string>
+    <string name="vault_export_csv">تصدير CSV</string>
+    <string name="vault_export_json">تصدير JSON</string>
+    <string name="vault_import_json">استيراد JSON</string>
+    <string name="vault_load_deal">تحميل الصفقة</string>
+    <string name="vault_delete_deal">حذف</string>
+    <string name="vault_saved_snackbar">تم حفظ الصفقة في خزنة ClauseCraft</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">حزمة مراجعة Gemini 2.5 Flash الذكية</string>
+    <string name="ai_generating">جاري تحليل البنود بواسطة Gemini 2.5 Flash…</string>
+    <string name="ai_offline_badge">وضع معاينة دون اتصال — حزمة بنود حتمية</string>
+    <string name="ai_live_badge">مخرجات منظمة مباشرة من Gemini 2.5 Flash</string>
+    <string name="ai_run_button">إنشاء مراجعة عميقة</string>
+    <string name="ai_export_pdf_button">تصدير مذكرة PDF ذات علامة تجارية</string>
+    <string name="ai_export_docx_md_button">تصدير Markdown جاهز لـ DOCX</string>
+    <string name="ai_pro_gate_title">ميزة Pro: مراجعة ذكاء اصطناعي متعددة الوسائط ومذكرة PDF</string>
+    <string name="ai_pro_gate_body">إنشاء استثناءات ملكية فكرية منظمة، وبنود إدراج رسوم الإلغاء، وقيود المراجعة، ومذكرات PDF للعملاء.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">استوديو ClauseCraft Pro</string>
+    <string name="paywall_subtitle">احمِ كل صفقة برند واتفاقية عدم إفصاح وبيان عمل بمراجعات Gemini 2.5 Flash وحزم العملاء.</string>
+    <string name="plan_yearly_title">تصريح الاستوديو السنوي</string>
+    <string name="plan_yearly_price">$39.99 / سنة</string>
+    <string name="plan_best_value">أفضل قيمة</string>
+    <string name="plan_monthly_title">تصريح شهري</string>
+    <string name="plan_monthly_price">$6.99 / شهر</string>
+    <string name="plan_lifetime_title">فتح مدى الحياة</string>
+    <string name="plan_lifetime_price">$69.99 دفعة واحدة</string>
+    <string name="paywall_subscribe_cta">متابعة</string>
+    <string name="paywall_restore_cta">استعادة المشتريات</string>
+    <string name="billing_status_idle">نظام فوترة Google Play v8 جاهز</string>
+    <string name="billing_status_pending">تأكيد الشراء معلق — سيتم فتح Pro بمجرد تسويته.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">إعدادات الاستوديو والمزامنة</string>
+    <string name="settings_theme_label">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_dynamic_color">لون Material You الديناميكي</string>
+    <string name="settings_language_label">لغة التطبيق</string>
+    <string name="language_system">افتراضي النظام</string>
+    <string name="settings_cloud_sync_title">خزنة سحابية اختيارية متعددة الأجهزة</string>
+    <string name="settings_cloud_sync_subtitle">سجل الدخول باستخدام Google لمزامنة عقود Pro عبر مصادقة Firebase.</string>
+    <string name="settings_sign_in_google">تسجيل الدخول باستخدام Google</string>
+    <string name="settings_sign_out">تسجيل الخروج</string>
+    <string name="settings_sync_now">مزامنة الخزنة الآن</string>
+    <string name="settings_debug_pro_preview">معاينة Pro لـ QA / التصحيح</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="settings_legal_disclaimer">تسجيل مخاطر العقود لأغراض إعلامية فقط — وليست استشارة قانونية.</string>
+    <string name="status_empty_contract">أدخل أو استورد نص عقد لتحليل أعمدة مخاطر صناع المحتوى الـ 8.</string>
+    <string name="error_generic_retry">إعادة المحاولة</string>
+</resources>

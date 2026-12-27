@@ -1,0 +1,1 @@
+﻿Rilis perdana! Pemindai kontrak 8-pilar, simulator tarif yield curve, dan paket redline Gemini 2.5 Flash Pro.

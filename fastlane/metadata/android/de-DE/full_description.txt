@@ -1,0 +1,16 @@
+Erkennen Sie IP-Diebstahl, ewige Lizenzen, fehlende Ausfallhonorare und Revisionsfallen vor der Unterschrift.
+
+ClauseCraft ist ein spezialisiertes Vertrags- und Klauselanalyse-Studio für UGC-Creator, Designer, Software-Entwickler und Berater.
+
+KOSTENLOSES OFFLINE-STUDIO (KEIN LOGIN, KEINE WERBUNG)
+• 8-Säulen-Risiko-Scorecard: Analysiert Urheberrechtsübertragungen, exklusive Dauerlizenzen, Ausfallhonorare, Net-15/30/60-Fristen, Kategorie-Exklusivität, unbegrenzte Überarbeitungen, Haftungslimits und Portfoliorechte.
+• Interaktive Ertrags-Kurve: Ziehen Sie Revisionsrunden oder Zahlungstage, um den realen Netto-Stundensatz zu sehen.
+• Risiko-Heatmap & Klausel-Drawer: Markierte Textstellen prüfen und verständliche Gegenklauseln kopieren.
+• Android Share Sheet & Glance Widget: Verträge aus Gmail oder Slack teilen und Net-30-Fristen direkt auf dem Startbildschirm verfolgen.
+
+CLAUSECRAFT PRO
+• Gemini 2.5 Flash KI-Redliner: Generiert strukturierte IP-Ausnahmen, Ausfallklauseln, Revisionslimits und Verzugszuschläge.
+• Gebrandete Kunden-PDF-Memos und DOCX-kompatible Markdown-Pakete.
+• Historische Kunden-Vergleichsmatrix und optionaler Firebase Cloud Vault Sync.
+
+Rein informative Vertragsrisiko-Bewertung — keine Rechtsberatung.

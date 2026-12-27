@@ -1,0 +1,16 @@
+Catch IP grabs, perpetual whitelisting clauses, missing kill fees, and unlimited revision traps before you sign.
+
+ClauseCraft is a dedicated freelance contract scanner and creator IP clause analyzer built for UGC creators, designers, software contractors, and consultants.
+
+FREE OFFLINE STUDIO (ZERO LOGIN WALL, ZERO ADS)
+• 8-Pillar Creator Risk Scorecard: Scans Work-for-Hire & IP transfer triggers, perpetual royalty-free licenses, kill-fee presence, Net-15/30/60 payment terms, category exclusivity, unlimited revisions, indemnity caps, and portfolio display rights.
+• Interactive Scope-Creep Yield Curve: Drag revision rounds or Net-payment days to see how extra feedback loops shrink your real take-home hourly rate.
+• Bottom-Sheet Risk Heatmap & Inline Clause Drawer: Inspect exact flagged excerpts and copy plain-English counter-clauses in one tap.
+• Android Share Sheet & Glance Widget: Send PDFs or text straight from Gmail, Slack, or Drive and track Net-30 and kill-fee deadlines on your home screen.
+
+CLAUSECRAFT PRO
+• Gemini 2.5 Flash Multimodal Redliner: Generates structured IP carve-outs, kill-fee insertion clauses, revision caps, and Net-15 late-fee addenda from pasted text, PDFs, or screenshots.
+• Branded Client Redline Memo PDF & DOCX-Ready Markdown packet exports.
+• Historical Client-Terms Comparison Matrix & optional Google Cloud Vault sync.
+
+Informational contract risk scoring only — not legal advice.

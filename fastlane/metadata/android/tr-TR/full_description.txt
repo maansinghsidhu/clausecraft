@@ -1,0 +1,1 @@
+﻿ClauseCraft; içerik üreticilerinin, serbest çalışanların ve tasarımcıların imza atmadan önce IP gasplarını, süresiz lisansları, fesih ücretlerini ve Net-60 nakit akışı gecikmelerini yakalamasına yardımcı olur. 8 sütunlu risk ısı haritası, kapsam genişlemesi oran simülatörü ve Gemini 2.5 Flash revizyon paketini içerir.

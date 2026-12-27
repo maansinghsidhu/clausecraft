@@ -1,0 +1,5 @@
+Initial commercial release (1.0.0):
+- 100% offline 8-pillar freelance contract & NDA risk scanner
+- Interactive Scope-Creep Yield Curve Canvas & Risk Heatstrip
+- Android Share Sheet PDF/image intake & Glance deadline widget
+- Pro Gemini 2.5 Flash structured redlines & branded PDF memo export

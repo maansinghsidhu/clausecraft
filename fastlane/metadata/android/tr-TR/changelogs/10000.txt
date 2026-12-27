@@ -1,0 +1,1 @@
+﻿İlk sürüm! 8 sütunlu sözleşme tarayıcı, verim eğrisi oran simülatörü ve Pro Gemini 2.5 Flash revizyon paketi.

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">NDA &amp; IP Risiko Studio</string>
+    <string name="shortcut_scan_short">Kontrak Scan</string>
+    <string name="shortcut_scan_long">Pindai kontrak atau NDA</string>
+    <string name="shortcut_sim_short">Simulator Tarif</string>
+    <string name="shortcut_sim_long">Buka simulator tarif scope-creep</string>
+    <string name="widget_description">Lacak tenggat waktu kontrak Net-30 dan kill-fee yang tertunda</string>
+    <string name="widget_title">Tenggat Waktu ClauseCraft</string>
+    <string name="widget_empty">Belum ada kontrak tersimpan. Ketuk untuk memindai NDA atau SOW.</string>
+    <string name="widget_score_badge">Skor %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">Kill %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">Buka brankas kontrak</string>
+    <string name="cd_open_heatmap">Buka peta panas risiko 8-pilar</string>
+    <string name="cd_open_settings">Buka pengaturan studio</string>
+    <string name="cd_upgrade_pro">Tingkatkan ke ClauseCraft Pro</string>
+    <string name="cd_copy_snippet">Salin cuplikan redline</string>
+    <string name="cd_expand_clause">Alihkan laci klausul</string>
+    <string name="cd_decrease_revisions">Kurangi revisi</string>
+    <string name="cd_increase_revisions">Tambah revisi</string>
+    <string name="cd_decrease_net_days">Kurangi hari pembayaran net</string>
+    <string name="cd_increase_net_days">Tambah hari pembayaran net</string>
+
+    <string name="pro_badge_active">PRO AKTIF</string>
+    <string name="pro_badge_unlock">JADI PRO</string>
+    <string name="vault_button">Brankas</string>
+    <string name="heatmap_button">Peta Panas</string>
+    <string name="scan_cta">Analisis Kontrak</string>
+    <string name="import_pdf_cta">Impor PDF</string>
+    <string name="import_photo_cta">Pemilih Foto</string>
+    <string name="save_vault_cta">Simpan ke Brankas</string>
+    <string name="export_markdown_cta">Ekspor Ringkasan</string>
+    <string name="ai_redline_cta">Paket Redline AI</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">Asupan Kontrak &amp; NDA</string>
+    <string name="contract_title_label">Judul Kesepakatan</string>
+    <string name="client_name_label">Klien / Merek</string>
+    <string name="contract_text_label">Tempel teks kontrak, NDA, atau SOW</string>
+    <string name="contract_text_hint">Tempel klausul atau impor PDF/tangkapan layar dari Gmail, Slack, atau Drive…</string>
+    <string name="sample_ugc_trap">Jebakan Merek UGC</string>
+    <string name="sample_design_sow">SOW Desain</string>
+    <string name="sample_balanced_msa">MSA Studio Seimbang</string>
+    <string name="shared_intent_loaded">Kontrak dimuat dari Bagikan Android</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">Skor Keamanan Kesepakatan</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">Kreator Aman</string>
+    <string name="grade_caution">Negosiasikan Syarat</string>
+    <string name="grade_trap">Jebakan Risiko Tinggi</string>
+    <string name="risk_heatstrip_title">Pita Panas Risiko 8-Pilar</string>
+    <string name="risk_heatstrip_subtitle">Ketuk segmen mana pun untuk memeriksa laci klausulnya</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">Kurva Hasil Scope-Creep</string>
+    <string name="yield_curve_subtitle">Seret kurva atau kontrol langkah untuk uji stres tarif bawa pulang</string>
+    <string name="metric_effective_rate">Tarif Bawa Pulang</string>
+    <string name="metric_worst_case_rate">Tarif Kasus Terburuk</string>
+    <string name="metric_kill_fee_payout">Lantai Kill-Fee</string>
+    <string name="metric_cash_drag">Seretan Tunggu Kas</string>
+    <string name="rate_per_hour">$%1$d/jam</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">Perkiraan Revisi: %1$d</string>
+    <string name="net_days_label">Ketentuan Pembayaran Net: Net-%1$d</string>
+    <string name="fee_input_label">Biaya Proyek ($)</string>
+    <string name="hours_input_label">Perkiraan Jam</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">Work-for-Hire &amp; IP</string>
+    <string name="pillar_license">Lisensi Abadi</string>
+    <string name="pillar_kill_fee">Kill Fee</string>
+    <string name="pillar_net_terms">Ketentuan Pembayaran Net</string>
+    <string name="pillar_non_compete">Non-Kompetisi</string>
+    <string name="pillar_revisions">Revisi Tak Terbatas</string>
+    <string name="pillar_indemnity">Batas Ganti Rugi</string>
+    <string name="pillar_portfolio">Hak Portofolio</string>
+
+    <string name="severity_safe">AMAN</string>
+    <string name="severity_caution">WASPADA</string>
+    <string name="severity_trap">JEBAKAN</string>
+    <string name="matched_excerpt_label">Kutipan Ditandai</string>
+    <string name="counter_clause_label">Redline Kontra-Klausul</string>
+    <string name="copy_counter_clause">Salin Redline</string>
+    <string name="copied_snackbar">Kontra-klausul disalin ke papan klip</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">Peta Panas Risiko &amp; Prasetel Industri</string>
+    <string name="industry_preset_label">Disiplin Kreator</string>
+    <string name="preset_ugc">Kreator UGC</string>
+    <string name="preset_design">Studio Desain</string>
+    <string name="preset_software">Perangkat Lunak</string>
+    <string name="preset_consulting">Konsultasi</string>
+    <string name="comparison_matrix_title">Matriks Syarat Klien Historis (Pro)</string>
+    <string name="comparison_unlock_hint">Buka Pro untuk membandingkan kontrak tersimpan secara berdampingan.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">Brankas Kontrak &amp; Tenggat Waktu</string>
+    <string name="vault_empty">Belum ada kontrak tersimpan. Simpan pemindaian aktif Anda untuk melacak tenggat waktu Net-30.</string>
+    <string name="vault_export_csv">Ekspor CSV</string>
+    <string name="vault_export_json">Ekspor JSON</string>
+    <string name="vault_import_json">Impor JSON</string>
+    <string name="vault_load_deal">Muat Kesepakatan</string>
+    <string name="vault_delete_deal">Hapus</string>
+    <string name="vault_saved_snackbar">Kesepakatan disimpan ke Brankas ClauseCraft</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Paket Redline Gemini 2.5 Flash AI</string>
+    <string name="ai_generating">Menganalisis klausul dengan Gemini 2.5 Flash…</string>
+    <string name="ai_offline_badge">Mode Pratinjau Offline — paket klausul deterministik</string>
+    <string name="ai_live_badge">Output Terstruktur Gemini 2.5 Flash Langsung</string>
+    <string name="ai_run_button">Hasilkan Redline Mendalam</string>
+    <string name="ai_export_pdf_button">Ekspor Memo PDF Bermerek</string>
+    <string name="ai_export_docx_md_button">Ekspor Markdown Siap-DOCX</string>
+    <string name="ai_pro_gate_title">Fitur Pro: Redline AI Multimodal &amp; Memo PDF Bermerek</string>
+    <string name="ai_pro_gate_body">Hasilkan pengecualian IP terstruktur, klausul penyisipan kill-fee, batasan revisi, dan memo PDF klien bermerek.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">Studio ClauseCraft Pro</string>
+    <string name="paywall_subtitle">Lindungi setiap kesepakatan merek, NDA, dan SOW dengan redline Gemini 2.5 Flash dan paket klien bermerek.</string>
+    <string name="plan_yearly_title">Pass Studio Tahunan</string>
+    <string name="plan_yearly_price">$39.99 / tahun</string>
+    <string name="plan_best_value">NILAI TERBAIK</string>
+    <string name="plan_monthly_title">Pass Bulanan</string>
+    <string name="plan_monthly_price">$6.99 / bulan</string>
+    <string name="plan_lifetime_title">Buka Kunci Seumur Hidup</string>
+    <string name="plan_lifetime_price">$69.99 sekali bayar</string>
+    <string name="paywall_subscribe_cta">Lanjutkan</string>
+    <string name="paywall_restore_cta">Pulihkan Pembelian</string>
+    <string name="billing_status_idle">Play Billing v8 siap</string>
+    <string name="billing_status_pending">Pembelian tertunda konfirmasi — Pro terbuka setelah selesai.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Pengaturan Studio &amp; Sinkronisasi</string>
+    <string name="settings_theme_label">Tampilan</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="settings_dynamic_color">Warna Dinamis Material You</string>
+    <string name="settings_language_label">Bahasa Aplikasi</string>
+    <string name="language_system">Default Sistem</string>
+    <string name="settings_cloud_sync_title">Brankas Cloud Multi-Perangkat Opsional</string>
+    <string name="settings_cloud_sync_subtitle">Masuk dengan Google untuk menyinkronkan kontrak Pro melalui Firebase Tenant Auth.</string>
+    <string name="settings_sign_in_google">Masuk dengan Google</string>
+    <string name="settings_sign_out">Keluar</string>
+    <string name="settings_sync_now">Sinkronkan Brankas Sekarang</string>
+    <string name="settings_debug_pro_preview">QA / Pratinjau Pro Debug</string>
+    <string name="settings_privacy_policy">Kebijakan Privasi</string>
+    <string name="settings_legal_disclaimer">Skor risiko kontrak informatif saja — bukan nasihat hukum.</string>
+    <string name="status_empty_contract">Masukkan atau impor teks kontrak untuk menganalisis 8 pilar risiko kreator.</string>
+    <string name="error_generic_retry">Coba Lagi</string>
+</resources>

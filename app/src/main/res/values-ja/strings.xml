@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">NDA・知財リスクスタジオ</string>
+    <string name="shortcut_scan_short">契約書スキャン</string>
+    <string name="shortcut_scan_long">契約書またはNDAをスキャン</string>
+    <string name="shortcut_sim_short">単価試算</string>
+    <string name="shortcut_sim_long">スコープクリープ単価シミュレーターを開く</string>
+    <string name="widget_description">保留中のNet-30支払期日とキャンセル料の期限を追跡</string>
+    <string name="widget_title">ClauseCraft 期日</string>
+    <string name="widget_empty">保存済みの契約書はありません。タップしてNDAまたはSOWをスキャン。</string>
+    <string name="widget_score_badge">スコア %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">補償 %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">契約ボールトを開く</string>
+    <string name="cd_open_heatmap">8項目リスクヒートマップを開く</string>
+    <string name="cd_open_settings">スタジオ設定を開く</string>
+    <string name="cd_upgrade_pro">ClauseCraft Proにアップグレード</string>
+    <string name="cd_copy_snippet">修正条項スニペットをコピー</string>
+    <string name="cd_expand_clause">条項ドロワーを開閉</string>
+    <string name="cd_decrease_revisions">修正回数を減らす</string>
+    <string name="cd_increase_revisions">修正回数を増やす</string>
+    <string name="cd_decrease_net_days">支払サイト日数を減らす</string>
+    <string name="cd_increase_net_days">支払サイト日数を増やす</string>
+
+    <string name="pro_badge_active">PRO 有効</string>
+    <string name="pro_badge_unlock">PROに加入</string>
+    <string name="vault_button">ボールト</string>
+    <string name="heatmap_button">ヒートマップ</string>
+    <string name="scan_cta">契約書を解析</string>
+    <string name="import_pdf_cta">PDFを読み込む</string>
+    <string name="import_photo_cta">写真を選択</string>
+    <string name="save_vault_cta">ボールトに保存</string>
+    <string name="export_markdown_cta">要約を書き出す</string>
+    <string name="ai_redline_cta">AIレッドライン資料</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">契約書・NDA取り込み</string>
+    <string name="contract_title_label">案件タイトル</string>
+    <string name="client_name_label">クライアント / ブランド</string>
+    <string name="contract_text_label">契約書・NDA・SOWの本文を貼り付け</string>
+    <string name="contract_text_hint">条文を貼り付けるか、Gmail・Slack・DriveからPDFやスクリーンショットを取り込みます…</string>
+    <string name="sample_ugc_trap">UGC案件の罠</string>
+    <string name="sample_design_sow">デザインSOW</string>
+    <string name="sample_balanced_msa">均衡の取れたMSA</string>
+    <string name="shared_intent_loaded">Android共有から契約書を読み込みました</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">案件安全性スコア</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">クリエイター保護</string>
+    <string name="grade_caution">条件交渉を推奨</string>
+    <string name="grade_trap">高リスク条項あり</string>
+    <string name="risk_heatstrip_title">8項目リスクヒートストリップ</string>
+    <string name="risk_heatstrip_subtitle">各セグメントをタップして条項ドロワーを確認</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">スコープクリープ収益カーブ</string>
+    <string name="yield_curve_subtitle">カーブや操作ボタンを動かして実質時給をストレステスト</string>
+    <string name="metric_effective_rate">実質時給</string>
+    <string name="metric_worst_case_rate">最悪時給</string>
+    <string name="metric_kill_fee_payout">キャンセル料下限</string>
+    <string name="metric_cash_drag">入金待ちコスト</string>
+    <string name="rate_per_hour">$%1$d/時間</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">想定修正回数: %1$d回</string>
+    <string name="net_days_label">支払条件: Net-%1$d</string>
+    <string name="fee_input_label">案件報酬 ($)</string>
+    <string name="hours_input_label">想定作業時間</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">職務著作・知財譲渡</string>
+    <string name="pillar_license">永久ライセンス</string>
+    <string name="pillar_kill_fee">キャンセル料</string>
+    <string name="pillar_net_terms">支払サイト条件</string>
+    <string name="pillar_non_compete">競業避止</string>
+    <string name="pillar_revisions">無制限修正</string>
+    <string name="pillar_indemnity">賠償責任上限</string>
+    <string name="pillar_portfolio">実績公開権</string>
+
+    <string name="severity_safe">安全</string>
+    <string name="severity_caution">注意</string>
+    <string name="severity_trap">危険</string>
+    <string name="matched_excerpt_label">検出された抜粋</string>
+    <string name="counter_clause_label">修正対案（レッドライン）</string>
+    <string name="copy_counter_clause">対案をコピー</string>
+    <string name="copied_snackbar">修正対案をクリップボードにコピーしました</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">リスクヒートマップ＆業種プリセット</string>
+    <string name="industry_preset_label">クリエイター職種</string>
+    <string name="preset_ugc">UGCクリエイター</string>
+    <string name="preset_design">デザインスタジオ</string>
+    <string name="preset_software">ソフトウェア開発</string>
+    <string name="preset_consulting">コンサルティング</string>
+    <string name="comparison_matrix_title">過去の取引先条件マトリクス (Pro)</string>
+    <string name="comparison_unlock_hint">Proをアンロックすると、保存済み契約書を並べて比較できます。</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">契約ボールト＆期日管理</string>
+    <string name="vault_empty">保存された契約書はありません。現在の解析結果を保存してNet-30期日を追跡しましょう。</string>
+    <string name="vault_export_csv">CSV書き出し</string>
+    <string name="vault_export_json">JSON書き出し</string>
+    <string name="vault_import_json">JSON読み込み</string>
+    <string name="vault_load_deal">案件を読み込む</string>
+    <string name="vault_delete_deal">削除</string>
+    <string name="vault_saved_snackbar">ClauseCraftボールトに案件を保存しました</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Gemini 2.5 Flash レッドライン資料</string>
+    <string name="ai_generating">Gemini 2.5 Flashで条項を解析中…</string>
+    <string name="ai_offline_badge">オフラインプレビュー — 決定論的条項パケット</string>
+    <string name="ai_live_badge">Gemini 2.5 Flash 構造化出力（ライブ）</string>
+    <string name="ai_run_button">ディープ・レッドラインを生成</string>
+    <string name="ai_export_pdf_button">ブランドPDFメモを書き出す</string>
+    <string name="ai_export_docx_md_button">DOCX対応Markdownを書き出す</string>
+    <string name="ai_pro_gate_title">Pro機能: マルチモーダルAIレッドライン＆ブランドPDFメモ</string>
+    <string name="ai_pro_gate_body">構造化された知財留保条項、キャンセル料追加条項、修正回数上限、クライアント提出用PDFメモを生成します。</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">ClauseCraft Pro スタジオ</string>
+    <string name="paywall_subtitle">Gemini 2.5 Flashの修正案と提出用資料パケットで、すべてのブランド案件・NDA・SOWを保護します。</string>
+    <string name="plan_yearly_title">年間スタジオパス</string>
+    <string name="plan_yearly_price">$39.99 / 年</string>
+    <string name="plan_best_value">一番お得</string>
+    <string name="plan_monthly_title">月額パス</string>
+    <string name="plan_monthly_price">$6.99 / 月</string>
+    <string name="plan_lifetime_title">買い切りアンロック</string>
+    <string name="plan_lifetime_price">$69.99（1回限り）</string>
+    <string name="paywall_subscribe_cta">続ける</string>
+    <string name="paywall_restore_cta">購入を復元</string>
+    <string name="billing_status_idle">Play Billing v8 準備完了</string>
+    <string name="billing_status_pending">購入の確認待ち — 決済完了後にProが有効になります。</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">スタジオ設定＆同期</string>
+    <string name="settings_theme_label">外観テーマ</string>
+    <string name="theme_system">システム</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="settings_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="settings_language_label">アプリの言語</string>
+    <string name="language_system">システムのデフォルト</string>
+    <string name="settings_cloud_sync_title">マルチデバイス・クラウド同期（任意）</string>
+    <string name="settings_cloud_sync_subtitle">Googleでログインすると、Firebaseテナント認証経由でPro契約書を同期できます。</string>
+    <string name="settings_sign_in_google">Googleでログイン</string>
+    <string name="settings_sign_out">ログアウト</string>
+    <string name="settings_sync_now">今すぐボールトを同期</string>
+    <string name="settings_debug_pro_preview">QA / デバッグ Pro プレビュー</string>
+    <string name="settings_privacy_policy">プライバシーポリシー</string>
+    <string name="settings_legal_disclaimer">情報提供目的の契約リスク評価であり、法的助言ではありません。</string>
+    <string name="status_empty_contract">8つのクリエイターリスク項目を解析するには、契約文を入力または取り込んでください。</string>
+    <string name="error_generic_retry">再試行</string>
+</resources>

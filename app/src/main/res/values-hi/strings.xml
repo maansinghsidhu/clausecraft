@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">एनडीए और आईपी जोखिम स्टूडियो</string>
+    <string name="shortcut_scan_short">अनुबंध स्कैन करें</string>
+    <string name="shortcut_scan_long">अनुबंध या एनडीए स्कैन करें</string>
+    <string name="shortcut_sim_short">रेट सिम्युलेटर</string>
+    <string name="shortcut_sim_long">स्कोप-क्रिप रेट सिम्युलेटर खोलें</string>
+    <string name="widget_description">लंबित नेट-30 और किल-फी अनुबंध समय सीमा को ट्रैक करें</string>
+    <string name="widget_title">क्लॉजक्राफ्ट समय सीमा</string>
+    <string name="widget_empty">अभी तक कोई अनुबंध सहेजा नहीं गया है। एनडीए या एसओडब्ल्यू स्कैन करने के लिए टैप करें।</string>
+    <string name="widget_score_badge">स्कोर %1$d</string>
+    <string name="widget_net_days">नेट-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">किल %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">अनुबंध वॉल्ट खोलें</string>
+    <string name="cd_open_heatmap">8-स्तंभ जोखिम हीटमैप खोलें</string>
+    <string name="cd_open_settings">स्टूडियो सेटिंग्स खोलें</string>
+    <string name="cd_upgrade_pro">क्लॉजक्राफ्ट प्रो में अपग्रेड करें</string>
+    <string name="cd_copy_snippet">रेडलाइन स्निपेट कॉपी करें</string>
+    <string name="cd_expand_clause">क्लॉज ड्रावर टॉगल करें</string>
+    <string name="cd_decrease_revisions">संशोधन घटाएं</string>
+    <string name="cd_increase_revisions">संशोधन बढ़ाएं</string>
+    <string name="cd_decrease_net_days">नेट भुगतान के दिन घटाएं</string>
+    <string name="cd_increase_net_days">नेट भुगतान के दिन बढ़ाएं</string>
+
+    <string name="pro_badge_active">प्रो सक्रिय</string>
+    <string name="pro_badge_unlock">प्रो प्राप्त करें</string>
+    <string name="vault_button">वॉल्ट</string>
+    <string name="heatmap_button">हीटमैप</string>
+    <string name="scan_cta">अनुबंध का विश्लेषण करें</string>
+    <string name="import_pdf_cta">पीडीएफ आयात करें</string>
+    <string name="import_photo_cta">फोटो पिकर</string>
+    <string name="save_vault_cta">वॉल्ट में सहेजें</string>
+    <string name="export_markdown_cta">सार निर्यात करें</string>
+    <string name="ai_redline_cta">एआई रेडलाइन पैकेट</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">अनुबंध और एनडीए इनटेक</string>
+    <string name="contract_title_label">डील शीर्षक</string>
+    <string name="client_name_label">क्लाइंट / ब्रांड</string>
+    <string name="contract_text_label">अनुबंध, एनडीए या एसओडब्ल्यू पाठ पेस्ट करें</string>
+    <string name="contract_text_hint">जीमेल, स्लैक या ड्राइव से क्लॉज पेस्ट करें या पीडीएफ/स्क्रीनशॉट आयात करें…</string>
+    <string name="sample_ugc_trap">यूजीसी ब्रांड ट्रैप</string>
+    <string name="sample_design_sow">डिज़ाइन एसओडब्ल्यू</string>
+    <string name="sample_balanced_msa">संतुलित स्टूडियो एमएसए</string>
+    <string name="shared_intent_loaded">एंड्रॉइड शेयर से अनुबंध लोड किया गया</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">डील सुरक्षा स्कोर</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">क्रिएटर सुरक्षित</string>
+    <string name="grade_caution">शर्तों पर बातचीत करें</string>
+    <string name="grade_trap">उच्च-जोखिम ट्रैप</string>
+    <string name="risk_heatstrip_title">8-स्तंभ जोखिम हीटस्ट्रिप</string>
+    <string name="risk_heatstrip_subtitle">अपने क्लॉज ड्रावर का निरीक्षण करने के लिए किसी भी खंड पर टैप करें</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">स्कोप-क्रिप यील्ड कर्व</string>
+    <string name="yield_curve_subtitle">टेक-होम रेट का परीक्षण करने के लिए कर्व या स्टेप कंट्रोल खींचें</string>
+    <string name="metric_effective_rate">टेक-होम रेट</string>
+    <string name="metric_worst_case_rate">सबसे खराब स्थिति दर</string>
+    <string name="metric_kill_fee_payout">किल-फी फ्लोर</string>
+    <string name="metric_cash_drag">नकद-प्रतीक्षा खींचें</string>
+    <string name="rate_per_hour">$%1$d/घंटा</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">अनुमानित संशोधन: %1$d</string>
+    <string name="net_days_label">नेट भुगतान शर्तें: नेट-%1$d</string>
+    <string name="fee_input_label">प्रोजेक्ट शुल्क ($)</string>
+    <string name="hours_input_label">अनुमानित घंटे</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">वर्क-फॉर-हायर और आईपी</string>
+    <string name="pillar_license">स्थायी लाइसेंस</string>
+    <string name="pillar_kill_fee">किल फी</string>
+    <string name="pillar_net_terms">नेट-भुगतान शर्तें</string>
+    <string name="pillar_non_compete">नॉन-कंपीट</string>
+    <string name="pillar_revisions">असीमित संशोधन</string>
+    <string name="pillar_indemnity">क्षतिपूर्ति कैप</string>
+    <string name="pillar_portfolio">पोर्टफोलियो अधिकार</string>
+
+    <string name="severity_safe">सुरक्षित</string>
+    <string name="severity_caution">सावधानी</string>
+    <string name="severity_trap">ट्रैप</string>
+    <string name="matched_excerpt_label">फ्लैग किया गया अंश</string>
+    <string name="counter_clause_label">काउंटर-क्लॉज रेडलाइन</string>
+    <string name="copy_counter_clause">रेडलाइन कॉपी करें</string>
+    <string name="copied_snackbar">काउंटर-क्लॉज क्लिपबोर्ड पर कॉपी किया गया</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">जोखिम हीटमैप और उद्योग प्रीसेट</string>
+    <string name="industry_preset_label">क्रिएटर विधा</string>
+    <string name="preset_ugc">यूजीसी क्रिएटर</string>
+    <string name="preset_design">डिज़ाइन स्टूडियो</string>
+    <string name="preset_software">सॉफ्टवेयर</string>
+    <string name="preset_consulting">परामर्श</string>
+    <string name="comparison_matrix_title">ऐतिहासिक क्लाइंट-शर्तें मैट्रिक्स (प्रो)</string>
+    <string name="comparison_unlock_hint">सहेजे गए अनुबंधों की तुलना करने के लिए प्रो अनलॉक करें।</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">अनुबंध वॉल्ट और समय सीमा</string>
+    <string name="vault_empty">अभी तक कोई अनुबंध सहेजा नहीं गया है। नेट-30 समय सीमा को ट्रैक करने के लिए अपना सक्रिय स्कैन सहेजें।</string>
+    <string name="vault_export_csv">सीएसवी निर्यात करें</string>
+    <string name="vault_export_json">जेएसओएन निर्यात करें</string>
+    <string name="vault_import_json">जेएसओएन आयात करें</string>
+    <string name="vault_load_deal">डील लोड करें</string>
+    <string name="vault_delete_deal">हटाएं</string>
+    <string name="vault_saved_snackbar">क्लॉजक्राफ्ट वॉल्ट में डील सहेजी गई</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">जेमिनी 2.5 फ्लैश रेडलाइन पैकेट</string>
+    <string name="ai_generating">जेमिनी 2.5 फ्लैश के साथ खंडों का विश्लेषण किया जा रहा है…</string>
+    <string name="ai_offline_badge">ऑफ़लाइन पूर्वावलोकन मोड — deterministic क्लॉज पैकेट</string>
+    <string name="ai_live_badge">लाइव जेमिनी 2.5 फ्लैश संरचित आउटपुट</string>
+    <string name="ai_run_button">डीप रेडलाइन जेनरेट करें</string>
+    <string name="ai_export_pdf_button">ब्रांडेड पीडीएफ मेमो निर्यात करें</string>
+    <string name="ai_export_docx_md_button">DOCX-तैयार मार्कडाउन निर्यात करें</string>
+    <string name="ai_pro_gate_title">प्रो फ़ीचर: मल्टीमॉडल एआई रेडलाइन और ब्रांडेड पीडीएफ मेमो</string>
+    <string name="ai_pro_gate_body">संरचित आईपी कार्व-आउट, किल-फी इंसर्टन क्लॉज, संशोधन कैप और ब्रांडेड क्लाइंट पीडीएफ मेमो जेनरेट करें।</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">क्लॉजक्राफ्ट प्रो स्टूडियो</string>
+    <string name="paywall_subtitle">जेमिनी 2.5 फ्लैश रेडलाइनों और ब्रांडेड क्लाइंट पैकेट के साथ हर ब्रांड डील, एनडीए और एसओडब्ल्यू की रक्षा करें।</string>
+    <string name="plan_yearly_title">वार्षिक स्टूडियो पास</string>
+    <string name="plan_yearly_price">$39.99 / वर्ष</string>
+    <string name="plan_best_value">सर्वोत्तम मूल्य</string>
+    <string name="plan_monthly_title">मासिक पास</string>
+    <string name="plan_monthly_price">$6.99 / माह</string>
+    <string name="plan_lifetime_title">लाइफटाइम अनलॉक</string>
+    <string name="plan_lifetime_price">$69.99 एकमुश्त</string>
+    <string name="paywall_subscribe_cta">जारी रखें</string>
+    <string name="paywall_restore_cta">खरीद पुनः प्राप्त करें</string>
+    <string name="billing_status_idle">प्ले बिलिंग v8 तैयार है</string>
+    <string name="billing_status_pending">खरीद पुष्टिकरण लंबित — तय होने पर प्रो अनलॉक हो जाता है।</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">स्टूडियो सेटिंग्स और सिंक</string>
+    <string name="settings_theme_label">रूप</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_light">लाइट</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="settings_language_label">ऐप भाषा</string>
+    <string name="language_system">सिस्टम डिफ़ॉल्ट</string>
+    <string name="settings_cloud_sync_title">वैकल्पिक मल्टी-डिवाइस क्लाउड वॉल्ट</string>
+    <string name="settings_cloud_sync_subtitle">फायरबेस टेनेंट ऑथ के माध्यम से प्रो अनुबंधों को सिंक करने के लिए गूगल से साइन इन करें।</string>
+    <string name="settings_sign_in_google">गूगल से साइन इन करें</string>
+    <string name="settings_sign_out">साइन आउट</string>
+    <string name="settings_sync_now">वॉल्ट अब सिंक करें</string>
+    <string name="settings_debug_pro_preview">क्यूए / डिबग प्रो पूर्वावलोकन</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="settings_legal_disclaimer">सूचनात्मक अनुबंध जोखिम स्कोरिंग मात्र — कानूनी सलाह नहीं।</string>
+    <string name="status_empty_contract">8 क्रिएटर जोखिम स्तंभों का विश्लेषण करने के लिए अनुबंध पाठ दर्ज करें या आयात करें।</string>
+    <string name="error_generic_retry">पुनः प्रयास करें</string>
+</resources>
