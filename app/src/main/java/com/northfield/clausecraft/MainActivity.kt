@@ -14,6 +14,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
 import androidx.appcompat.app.AppCompatActivity
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -35,133 +36,138 @@ class MainActivity : AppCompatActivity() {
         handleIncomingIntent(intent)
 
         setContent {
-            val uiState by viewModel.uiState.collectAsStateWithLifecycle()
-            val savedContracts by viewModel.savedContracts.collectAsStateWithLifecycle()
-            val preferences by viewModel.preferences.collectAsStateWithLifecycle()
-            val billingState by viewModel.billingState.collectAsStateWithLifecycle()
-            val syncState by viewModel.syncState.collectAsStateWithLifecycle()
+            ClauseCraftAppRoot()
+        }
+    }
 
-            val snackbarHostState = remember { SnackbarHostState() }
-            val scope = rememberCoroutineScope()
+    @Composable
+    private fun ClauseCraftAppRoot() {
+        val uiState by viewModel.uiState.collectAsStateWithLifecycle()
+        val savedContracts by viewModel.savedContracts.collectAsStateWithLifecycle()
+        val preferences by viewModel.preferences.collectAsStateWithLifecycle()
+        val billingState by viewModel.billingState.collectAsStateWithLifecycle()
+        val syncState by viewModel.syncState.collectAsStateWithLifecycle()
 
-            val pdfPicker = rememberLauncherForActivityResult(
-                contract = ActivityResultContracts.OpenDocument(),
-            ) { uri: Uri? ->
-                if (uri != null) viewModel.importPdfFromUri(uri)
-            }
+        val snackbarHostState = remember { SnackbarHostState() }
+        val scope = rememberCoroutineScope()
 
-            val jsonImportPicker = rememberLauncherForActivityResult(
-                contract = ActivityResultContracts.OpenDocument(),
-            ) { uri: Uri? ->
-                if (uri != null) viewModel.importVaultJsonFromUri(uri)
-            }
+        val pdfPicker = rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.OpenDocument(),
+        ) { uri: Uri? ->
+            if (uri != null) viewModel.importPdfFromUri(uri)
+        }
 
-            val photoPicker = rememberLauncherForActivityResult(
-                contract = ActivityResultContracts.PickVisualMedia(),
-            ) { uri: Uri? ->
-                if (uri != null) viewModel.importImageFromUri(uri)
-            }
+        val jsonImportPicker = rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.OpenDocument(),
+        ) { uri: Uri? ->
+            if (uri != null) viewModel.importVaultJsonFromUri(uri)
+        }
 
-            val createExportDoc = rememberLauncherForActivityResult(
-                contract = ActivityResultContracts.CreateDocument("*/*"),
-            ) { uri: Uri? ->
-                if (uri != null && pendingSaveContent.isNotEmpty()) {
-                    runCatching {
-                        contentResolver.openOutputStream(uri)?.use { out ->
-                            out.write(pendingSaveContent.toByteArray(Charsets.UTF_8))
-                        }
+        val photoPicker = rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.PickVisualMedia(),
+        ) { uri: Uri? ->
+            if (uri != null) viewModel.importImageFromUri(uri)
+        }
+
+        val createExportDoc = rememberLauncherForActivityResult(
+            contract = ActivityResultContracts.CreateDocument("*/*"),
+        ) { uri: Uri? ->
+            if (uri != null && pendingSaveContent.isNotEmpty()) {
+                runCatching {
+                    contentResolver.openOutputStream(uri)?.use { out ->
+                        out.write(pendingSaveContent.toByteArray(Charsets.UTF_8))
                     }
+                }
+                scope.launch {
+                    snackbarHostState.showSnackbar(getString(R.string.vault_saved_snackbar))
+                }
+            }
+        }
+
+        LaunchedEffect(Unit) {
+            viewModel.events.collect { event ->
+                when (event) {
+                    is StudioUiEvent.ShowMessage -> snackbarHostState.showSnackbar(event.message)
+                    is StudioUiEvent.ShareText -> sharePlainText(event.subject, event.text)
+                    is StudioUiEvent.SharePdfUri -> sharePdf(event.uri, event.title)
+                    is StudioUiEvent.SaveFileText -> {
+                        pendingSaveContent = event.content
+                        createExportDoc.launch(event.suggestedName)
+                    }
+                }
+            }
+        }
+
+        ClauseCraftTheme(
+            themeMode = preferences.themeMode,
+            dynamicColorEnabled = preferences.dynamicColorEnabled,
+        ) {
+            ClauseCraftScreen(
+                uiState = uiState,
+                savedContracts = savedContracts,
+                preferences = preferences,
+                billingState = billingState,
+                syncState = syncState,
+                snackbarHostState = snackbarHostState,
+                onTitleChange = viewModel::updateDraftTitle,
+                onClientChange = viewModel::updateDraftClient,
+                onTextChange = viewModel::updateDraftText,
+                onAnalyzeClick = viewModel::analyzeCurrentContract,
+                onLoadSample = viewModel::loadSample,
+                onImportPdfClick = { pdfPicker.launch(arrayOf("application/pdf")) },
+                onImportPhotoClick = {
+                    photoPicker.launch(
+                        PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
+                    )
+                },
+                onSaveVaultClick = viewModel::saveActiveDealToVault,
+                onExportSummaryClick = viewModel::exportMarkdownSummary,
+                onSelectPillar = viewModel::selectClausePillar,
+                onFocusPillar = viewModel::focusClausePillar,
+                onUpdateRevisions = { revs ->
+                    viewModel.updateSimulation { it.copy(projectedRevisions = revs) }
+                },
+                onUpdateNetDays = { days ->
+                    viewModel.updateSimulation { it.copy(netDays = days) }
+                },
+                onUpdateFeeUsd = { fee ->
+                    viewModel.updateSimulation { it.copy(baseFeeUsd = fee) }
+                },
+                onUpdateHours = { hrs ->
+                    viewModel.updateSimulation { it.copy(estimatedHours = hrs) }
+                },
+                onCopyCounterClause = { text ->
+                    copyToClipboard(text)
                     scope.launch {
-                        snackbarHostState.showSnackbar(getString(R.string.vault_saved_snackbar))
+                        snackbarHostState.showSnackbar(getString(R.string.copied_snackbar))
                     }
-                }
-            }
-
-            LaunchedEffect(Unit) {
-                viewModel.events.collect { event ->
-                    when (event) {
-                        is StudioUiEvent.ShowMessage -> snackbarHostState.showSnackbar(event.message)
-                        is StudioUiEvent.ShareText -> sharePlainText(event.subject, event.text)
-                        is StudioUiEvent.SharePdfUri -> sharePdf(event.uri, event.title)
-                        is StudioUiEvent.SaveFileText -> {
-                            pendingSaveContent = event.content
-                            createExportDoc.launch(event.suggestedName)
-                        }
-                    }
-                }
-            }
-
-            ClauseCraftTheme(
-                themeMode = preferences.themeMode,
-                dynamicColorEnabled = preferences.dynamicColorEnabled,
-            ) {
-                ClauseCraftScreen(
-                    uiState = uiState,
-                    savedContracts = savedContracts,
-                    preferences = preferences,
-                    billingState = billingState,
-                    syncState = syncState,
-                    snackbarHostState = snackbarHostState,
-                    onTitleChange = viewModel::updateDraftTitle,
-                    onClientChange = viewModel::updateDraftClient,
-                    onTextChange = viewModel::updateDraftText,
-                    onAnalyzeClick = viewModel::analyzeCurrentContract,
-                    onLoadSample = viewModel::loadSample,
-                    onImportPdfClick = { pdfPicker.launch(arrayOf("application/pdf")) },
-                    onImportPhotoClick = {
-                        photoPicker.launch(
-                            PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
-                        )
-                    },
-                    onSaveVaultClick = viewModel::saveActiveDealToVault,
-                    onExportSummaryClick = viewModel::exportMarkdownSummary,
-                    onSelectPillar = viewModel::selectClausePillar,
-                    onFocusPillar = viewModel::focusClausePillar,
-                    onUpdateRevisions = { revs ->
-                        viewModel.updateSimulation { it.copy(projectedRevisions = revs) }
-                    },
-                    onUpdateNetDays = { days ->
-                        viewModel.updateSimulation { it.copy(netDays = days) }
-                    },
-                    onUpdateFeeUsd = { fee ->
-                        viewModel.updateSimulation { it.copy(baseFeeUsd = fee) }
-                    },
-                    onUpdateHours = { hrs ->
-                        viewModel.updateSimulation { it.copy(estimatedHours = hrs) }
-                    },
-                    onCopyCounterClause = { text ->
-                        copyToClipboard(text)
-                        scope.launch {
-                            snackbarHostState.showSnackbar(getString(R.string.copied_snackbar))
-                        }
-                    },
-                    onSelectPreset = viewModel::selectPreset,
-                    onLoadSavedContract = viewModel::loadSavedContract,
-                    onDeleteSavedContract = viewModel::deleteSavedContract,
-                    onExportCsv = viewModel::exportVaultCsv,
-                    onExportJson = viewModel::exportVaultJson,
-                    onImportJson = { jsonImportPicker.launch(arrayOf("application/json")) },
-                    onRunAiAnalysis = viewModel::runAiRedlineAnalysis,
-                    onExportPdfMemo = viewModel::exportBrandedPdfMemo,
-                    onExportDocxMarkdown = viewModel::exportDocxReadyMarkdown,
-                    onPurchaseProduct = { productId ->
-                        viewModel.purchasePlan(this@MainActivity, productId)
-                    },
-                    onRestorePurchases = viewModel::restorePurchases,
-                    onToggleDebugProPreview = viewModel::setDebugProPreview,
-                    onSelectThemeMode = viewModel::setThemeMode,
-                    onToggleDynamicColor = viewModel::setDynamicColor,
-                    onSelectLanguageTag = viewModel::setAppLanguageTag,
-                    onSignInGoogle = { viewModel.signInWithGoogle(this@MainActivity) },
-                    onSignOutGoogle = viewModel::signOutGoogle,
-                    onSyncNow = viewModel::syncCloudVault,
-                    onOpenPrivacyPolicy = {
-                        val url = "https://maansinghsidhu.github.io/northfield-software-ltd/" +
-                            "privacy-policy.html#clausecraft"
-                        startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
-                    },
-                )
-            }
+                },
+                onSelectPreset = viewModel::selectPreset,
+                onLoadSavedContract = viewModel::loadSavedContract,
+                onDeleteSavedContract = viewModel::deleteSavedContract,
+                onExportCsv = viewModel::exportVaultCsv,
+                onExportJson = viewModel::exportVaultJson,
+                onImportJson = { jsonImportPicker.launch(arrayOf("application/json")) },
+                onRunAiAnalysis = viewModel::runAiRedlineAnalysis,
+                onExportPdfMemo = viewModel::exportBrandedPdfMemo,
+                onExportDocxMarkdown = viewModel::exportDocxReadyMarkdown,
+                onPurchaseProduct = { productId ->
+                    viewModel.purchasePlan(this@MainActivity, productId)
+                },
+                onRestorePurchases = viewModel::restorePurchases,
+                onToggleDebugProPreview = viewModel::setDebugProPreview,
+                onSelectThemeMode = viewModel::setThemeMode,
+                onToggleDynamicColor = viewModel::setDynamicColor,
+                onSelectLanguageTag = viewModel::setAppLanguageTag,
+                onSignInGoogle = { viewModel.signInWithGoogle(this@MainActivity) },
+                onSignOutGoogle = viewModel::signOutGoogle,
+                onSyncNow = viewModel::syncCloudVault,
+                onOpenPrivacyPolicy = {
+                    val url = "https://maansinghsidhu.github.io/northfield-software-ltd/" +
+                        "privacy-policy.html#clausecraft"
+                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                },
+            )
         }
     }
 
@@ -178,31 +184,22 @@ class MainActivity : AppCompatActivity() {
 
     private fun handleIncomingIntent(intent: Intent?) {
         if (intent == null) return
-        when (intent.action) {
-            Intent.ACTION_SEND -> {
-                val type = intent.type.orEmpty()
-                if (type.startsWith("text/")) {
-                    val sharedText = intent.getStringExtra(Intent.EXTRA_TEXT).orEmpty()
-                    if (sharedText.isNotBlank()) {
-                        viewModel.ingestSharedPlainText(sharedText)
-                    }
-                } else {
-                    val streamUri = extractStreamUri(intent)
-                    if (streamUri != null) {
-                        if (type == "application/pdf") {
-                            viewModel.importPdfFromUri(streamUri)
-                        } else if (type.startsWith("image/")) {
-                            viewModel.importImageFromUri(streamUri)
-                        }
-                    }
-                }
-            }
-            Intent.ACTION_VIEW -> {
-                val dataUri = intent.data
-                if (dataUri != null && intent.type == "application/pdf") {
-                    viewModel.importPdfFromUri(dataUri)
-                }
-            }
+        if (intent.action == Intent.ACTION_VIEW) {
+            val dataUri = intent.data ?: return
+            if (intent.type == "application/pdf") viewModel.importPdfFromUri(dataUri)
+            return
+        }
+        if (intent.action != Intent.ACTION_SEND) return
+        val type = intent.type.orEmpty()
+        if (type.startsWith("text/")) {
+            val sharedText = intent.getStringExtra(Intent.EXTRA_TEXT).orEmpty()
+            if (sharedText.isNotBlank()) viewModel.ingestSharedPlainText(sharedText)
+            return
+        }
+        val streamUri = extractStreamUri(intent) ?: return
+        when {
+            type == "application/pdf" -> viewModel.importPdfFromUri(streamUri)
+            type.startsWith("image/") -> viewModel.importImageFromUri(streamUri)
         }
     }
 

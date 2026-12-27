@@ -36,6 +36,15 @@ class ContractAiAnalyzer(
         }
 
         runCatching {
+            val redlineItemSchema = Schema.obj(
+                properties = mapOf(
+                    "pillarCode" to Schema.string("CL-01 to CL-08 code"),
+                    "clauseTitle" to Schema.string("Short clause heading"),
+                    "riskReason" to Schema.string("Why this clause hurts the creator"),
+                    "proposedRedline" to Schema.string("Replacement legal-plain-English clause"),
+                    "clientFriendlyEmailNote" to Schema.string("Polite 1-sentence negotiation note"),
+                ),
+            )
             val schema = Schema.obj(
                 properties = mapOf(
                     "executiveSummary" to Schema.string("Concise 2-sentence creator contract risk brief"),
@@ -44,17 +53,7 @@ class ContractAiAnalyzer(
                     "killFeeClause" to Schema.string("Ready-to-paste kill-fee insertion clause"),
                     "revisionCapClause" to Schema.string("Ready-to-paste revision cap and overage clause"),
                     "netPaymentAddendum" to Schema.string("Ready-to-paste Net-15/30 late-fee payment addendum"),
-                    "redlines" to Schema.array(
-                        items = Schema.obj(
-                            properties = mapOf(
-                                "pillarCode" to Schema.string("CL-01 to CL-08 code"),
-                                "clauseTitle" to Schema.string("Short clause heading"),
-                                "riskReason" to Schema.string("Why this clause hurts the creator"),
-                                "proposedRedline" to Schema.string("Replacement legal-plain-English clause"),
-                                "clientFriendlyEmailNote" to Schema.string("Polite 1-sentence negotiation note"),
-                            ),
-                        ),
-                    ),
+                    "redlines" to Schema.array(items = redlineItemSchema),
                 ),
             )
 

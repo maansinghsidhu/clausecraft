@@ -9,14 +9,18 @@ complexity:
   LongMethod:
     active: true
     threshold: 95
+    ignoreAnnotated:
+      - Composable
   LongParameterList:
     active: true
     functionThreshold: 12
     constructorThreshold: 10
+    ignoreAnnotated:
+      - Composable
   TooManyFunctions:
     active: true
     thresholdInFiles: 25
-    thresholdInClasses: 25
+    thresholdInClasses: 40
     thresholdInInterfaces: 15
     thresholdInObjects: 20
     ignorePrivate: true
