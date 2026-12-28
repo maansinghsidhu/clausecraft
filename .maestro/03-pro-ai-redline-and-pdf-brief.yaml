@@ -1,6 +1,7 @@
 appId: com.northfield.clausecraft
 ---
-- launchApp
+- launchApp:
+    clearState: true
 - assertVisible:
     id: "btn_pro_pill"
 - tapOn:
@@ -14,9 +15,17 @@ appId: com.northfield.clausecraft
     timeout: 10000
 - tapOn:
     id: "switch_debug_pro_paywall"
-- back
-- assertVisible:
-    id: "btn_open_ai_packet"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_paywall"
+    direction: UP
+    timeout: 10000
+- tapOn:
+    id: "btn_close_paywall"
+- extendedWaitUntil:
+    visible:
+      id: "btn_open_ai_packet"
+    timeout: 10000
 - tapOn:
     id: "btn_open_ai_packet"
 - assertVisible:
