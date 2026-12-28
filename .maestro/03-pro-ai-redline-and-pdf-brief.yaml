@@ -36,6 +36,11 @@ appId: com.northfield.clausecraft
     visible:
       id: "badge_ai_mode"
     timeout: 15000
+- scrollUntilVisible:
+    element:
+      id: "btn_export_pdf_memo"
+    direction: DOWN
+    timeout: 10000
 - assertVisible:
     id: "btn_export_pdf_memo"
 - takeScreenshot: "maestro-artifacts/03-pro-ai-redline"
