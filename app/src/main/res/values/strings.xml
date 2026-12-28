@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">NDA &amp; IP Risk Studio</string>
+    <string name="shortcut_scan_short">Scan Contract</string>
+    <string name="shortcut_scan_long">Scan contract or NDA</string>
+    <string name="shortcut_sim_short">Rate Simulator</string>
+    <string name="shortcut_sim_long">Open scope-creep rate simulator</string>
+    <string name="widget_description">Track pending Net-30 and kill-fee contract deadlines</string>
+    <string name="widget_title">ClauseCraft Deadlines</string>
+    <string name="widget_empty">No saved contracts yet. Tap to scan an NDA or SOW.</string>
+    <string name="widget_score_badge">Score %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">Kill %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">Open contract vault</string>
+    <string name="cd_open_heatmap">Open 8-pillar risk heatmap</string>
+    <string name="cd_open_settings">Open studio settings</string>
+    <string name="cd_upgrade_pro">Upgrade to ClauseCraft Pro</string>
+    <string name="cd_copy_snippet">Copy redline snippet</string>
+    <string name="cd_expand_clause">Toggle clause drawer</string>
+    <string name="cd_decrease_revisions">Decrease revisions</string>
+    <string name="cd_increase_revisions">Increase revisions</string>
+    <string name="cd_decrease_net_days">Decrease net payment days</string>
+    <string name="cd_increase_net_days">Increase net payment days</string>
+
+    <string name="pro_badge_active">PRO ACTIVE</string>
+    <string name="pro_badge_unlock">GO PRO</string>
+    <string name="vault_button">Vault</string>
+    <string name="heatmap_button">Heatmap</string>
+    <string name="scan_cta">Analyze Contract</string>
+    <string name="import_pdf_cta">Import PDF</string>
+    <string name="import_photo_cta">Photo Picker</string>
+    <string name="save_vault_cta">Save to Vault</string>
+    <string name="export_markdown_cta">Export Summary</string>
+    <string name="ai_redline_cta">AI Redline Packet</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">Contract &amp; NDA Intake</string>
+    <string name="contract_title_label">Deal Title</string>
+    <string name="client_name_label">Client / Brand</string>
+    <string name="contract_text_label">Paste contract, NDA, or SOW text</string>
+    <string name="contract_text_hint">Paste clauses or import a PDF/screenshot from Gmail, Slack, or Drive…</string>
+    <string name="sample_ugc_trap">UGC Brand Trap</string>
+    <string name="sample_design_sow">Design SOW</string>
+    <string name="sample_balanced_msa">Balanced Studio MSA</string>
+    <string name="shared_intent_loaded">Loaded contract from Android Share</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">Deal Safety Score</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">Creator Safe</string>
+    <string name="grade_caution">Negotiate Terms</string>
+    <string name="grade_trap">High-Risk Trap</string>
+    <string name="risk_heatstrip_title">8-Pillar Risk Heatstrip</string>
+    <string name="risk_heatstrip_subtitle">Tap any segment to inspect its clause drawer</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">Scope-Creep Yield Curve</string>
+    <string name="yield_curve_subtitle">Drag the curve or step controls to stress-test take-home rate</string>
+    <string name="metric_effective_rate">Take-Home Rate</string>
+    <string name="metric_worst_case_rate">Worst-Case Rate</string>
+    <string name="metric_kill_fee_payout">Kill-Fee Floor</string>
+    <string name="metric_cash_drag">Cash-Wait Drag</string>
+    <string name="rate_per_hour">$%1$d/hr</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">Projected Revisions: %1$d</string>
+    <string name="net_days_label">Net Payment Terms: Net-%1$d</string>
+    <string name="fee_input_label">Project Fee ($)</string>
+    <string name="hours_input_label">Estimated Hours</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">Work-for-Hire &amp; IP</string>
+    <string name="pillar_license">Perpetual License</string>
+    <string name="pillar_kill_fee">Kill Fee</string>
+    <string name="pillar_net_terms">Net-Payment Terms</string>
+    <string name="pillar_non_compete">Non-Compete</string>
+    <string name="pillar_revisions">Unlimited Revisions</string>
+    <string name="pillar_indemnity">Indemnity Cap</string>
+    <string name="pillar_portfolio">Portfolio Rights</string>
+
+    <string name="severity_safe">SAFE</string>
+    <string name="severity_caution">CAUTION</string>
+    <string name="severity_trap">TRAP</string>
+    <string name="matched_excerpt_label">Flagged Excerpt</string>
+    <string name="counter_clause_label">Counter-Clause Redline</string>
+    <string name="copy_counter_clause">Copy Redline</string>
+    <string name="copied_snackbar">Counter-clause copied to clipboard</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">Risk Heatmap &amp; Industry Presets</string>
+    <string name="industry_preset_label">Creator Discipline</string>
+    <string name="preset_ugc">UGC Creator</string>
+    <string name="preset_design">Design Studio</string>
+    <string name="preset_software">Software</string>
+    <string name="preset_consulting">Consulting</string>
+    <string name="comparison_matrix_title">Historical Client-Terms Matrix (Pro)</string>
+    <string name="comparison_unlock_hint">Unlock Pro to benchmark saved contracts side-by-side.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">Contract Vault &amp; Deadlines</string>
+    <string name="vault_empty">No contracts saved yet. Save your active scan to track Net-30 deadlines.</string>
+    <string name="vault_export_csv">Export CSV</string>
+    <string name="vault_export_json">Export JSON</string>
+    <string name="vault_import_json">Import JSON</string>
+    <string name="vault_load_deal">Load Deal</string>
+    <string name="vault_delete_deal">Delete</string>
+    <string name="vault_saved_snackbar">Deal saved to ClauseCraft Vault</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Gemini 2.5 Flash Redline Packet</string>
+    <string name="ai_generating">Analyzing clauses with Gemini 2.5 Flash…</string>
+    <string name="ai_offline_badge">Offline Preview Mode — deterministic clause packet</string>
+    <string name="ai_live_badge">Live Gemini 2.5 Flash Structured Output</string>
+    <string name="ai_run_button">Generate Deep Redline</string>
+    <string name="ai_export_pdf_button">Export Branded PDF Memo</string>
+    <string name="ai_export_docx_md_button">Export DOCX-Ready Markdown</string>
+    <string name="ai_pro_gate_title">Pro Feature: Multimodal AI Redline &amp; Branded PDF Memo</string>
+    <string name="ai_pro_gate_body">Generate structured IP carve-outs, kill-fee insertion clauses, revision caps, and branded client PDF memos.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">ClauseCraft Pro Studio</string>
+    <string name="paywall_subtitle">Protect every brand deal, NDA, and SOW with Gemini 2.5 Flash redlines and branded client packets.</string>
+    <string name="plan_yearly_title">Annual Studio Pass</string>
+    <string name="plan_yearly_price">$39.99 / year</string>
+    <string name="plan_best_value">BEST VALUE</string>
+    <string name="plan_monthly_title">Monthly Pass</string>
+    <string name="plan_monthly_price">$6.99 / month</string>
+    <string name="plan_lifetime_title">Lifetime Unlock</string>
+    <string name="plan_lifetime_price">$69.99 one-time</string>
+    <string name="paywall_subscribe_cta">Continue</string>
+    <string name="paywall_restore_cta">Restore Purchases</string>
+    <string name="billing_status_idle">Play Billing v8 ready</string>
+    <string name="billing_status_pending">Purchase pending confirmation — Pro unlocks once settled.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Studio Settings &amp; Sync</string>
+    <string name="settings_theme_label">Appearance</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Material You Dynamic Color</string>
+    <string name="settings_language_label">App Language</string>
+    <string name="language_system">System Default</string>
+    <string name="settings_cloud_sync_title">Optional Multi-Device Cloud Vault</string>
+    <string name="settings_cloud_sync_subtitle">Sign in with Google to sync Pro contracts via Firebase Tenant Auth.</string>
+    <string name="settings_sign_in_google">Sign in with Google</string>
+    <string name="settings_sign_out">Sign Out</string>
+    <string name="settings_sync_now">Sync Vault Now</string>
+    <string name="settings_debug_pro_preview">QA / Debug Pro Preview</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_legal_disclaimer">Informational contract risk scoring only — not legal advice.</string>
+    <string name="status_empty_contract">Enter or import contract text to analyze 8 creator risk pillars.</string>
+    <string name="error_generic_retry">Retry</string>
+</resources>

@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">NDA ve IP Risk Stüdyosu</string>
+    <string name="shortcut_scan_short">Sözleşmeyi Tara</string>
+    <string name="shortcut_scan_long">Sözleşme veya NDA tara</string>
+    <string name="shortcut_sim_short">Oran Simülatörü</string>
+    <string name="shortcut_sim_long">Kapsam genişlemesi oran simülatörünü aç</string>
+    <string name="widget_description">Bekleyen Net-30 ve fesih ücreti sözleşme son tarihlerini takip edin</string>
+    <string name="widget_title">ClauseCraft Son Tarihleri</string>
+    <string name="widget_empty">Henüz kayıtlı sözleşme yok. Bir NDA veya SOW taramak için dokunun.</string>
+    <string name="widget_score_badge">Puan %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">Fesih %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">Sözleşme kasasını aç</string>
+    <string name="cd_open_heatmap">8 sütunlu risk ısı haritasını aç</string>
+    <string name="cd_open_settings">Stüdyo ayarlarını aç</string>
+    <string name="cd_upgrade_pro">ClauseCraft Pro\'ya Yükselt</string>
+    <string name="cd_copy_snippet">Revizyon parçasını kopyala</string>
+    <string name="cd_expand_clause">Madde çekmecesini aç/kapat</string>
+    <string name="cd_decrease_revisions">Revizyonları azalt</string>
+    <string name="cd_increase_revisions">Revizyonları artır</string>
+    <string name="cd_decrease_net_days">Net ödeme günlerini azalt</string>
+    <string name="cd_increase_net_days">Net ödeme günlerini artır</string>
+
+    <string name="pro_badge_active">PRO AKTİF</string>
+    <string name="pro_badge_unlock">PRO\'YA GEÇ</string>
+    <string name="vault_button">Kasa</string>
+    <string name="heatmap_button">Isı Haritası</string>
+    <string name="scan_cta">Sözleşmeyi Analiz Et</string>
+    <string name="import_pdf_cta">PDF İçe Aktar</string>
+    <string name="import_photo_cta">Fotoğraf Seçici</string>
+    <string name="save_vault_cta">Kasaya Kaydet</string>
+    <string name="export_markdown_cta">Özeti Dışa Aktar</string>
+    <string name="ai_redline_cta">YZ Revizyon Paketi</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">Sözleşme ve NDA Girişi</string>
+    <string name="contract_title_label">Anlaşma Başlığı</string>
+    <string name="client_name_label">Müşteri / Marka</string>
+    <string name="contract_text_label">Sözleşme, NDA veya SOW metnini yapıştırın</string>
+    <string name="contract_text_hint">Maddeleri yapıştırın veya Gmail, Slack ya da Drive\'dan PDF/ekran görüntüsü içe aktarın…</string>
+    <string name="sample_ugc_trap">UGC Marka Tuzağı</string>
+    <string name="sample_design_sow">Tasarım SOW\'u</string>
+    <string name="sample_balanced_msa">Dengeli Stüdyo MSA\'sı</string>
+    <string name="shared_intent_loaded">Android Paylaş\'tan sözleşme yüklendi</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">Anlaşma Güvenlik Puanı</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">İçerik Üreticisi Güvenli</string>
+    <string name="grade_caution">Şartları Müzakere Et</string>
+    <string name="grade_trap">Yüksek Riskli Tuzak</string>
+    <string name="risk_heatstrip_title">8 Sütunlu Risk Isı Şeridi</string>
+    <string name="risk_heatstrip_subtitle">Madde çekmecesini incelemek için herhangi bir segmente dokunun</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">Kapsam Genişlemesi Verim Eğrisi</string>
+    <string name="yield_curve_subtitle">Net kazanç oranını stres testine tabi tutmak için eğriyi veya adım kontrollerini sürükleyin</string>
+    <string name="metric_effective_rate">Net Kazanç Oranı</string>
+    <string name="metric_worst_case_rate">En Kötü Senaryo Oranı</string>
+    <string name="metric_kill_fee_payout">Fesih Ücreti Tabanı</string>
+    <string name="metric_cash_drag">Nakit Bekleme Yükü</string>
+    <string name="rate_per_hour">$%1$d/saat</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">Tahmini Revizyonlar: %1$d</string>
+    <string name="net_days_label">Net Ödeme Koşulları: Net-%1$d</string>
+    <string name="fee_input_label">Proje Ücreti ($)</string>
+    <string name="hours_input_label">Tahmini Saat</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">Eser Sözleşmesi ve Fikri Mülkiyet</string>
+    <string name="pillar_license">Süresiz Lisans</string>
+    <string name="pillar_kill_fee">Fesih Ücreti</string>
+    <string name="pillar_net_terms">Net Ödeme Koşulları</string>
+    <string name="pillar_non_compete">Rekabet Yasağı</string>
+    <string name="pillar_revisions">Sınırsız Revizyon</string>
+    <string name="pillar_indemnity">Tazminat Sınırı</string>
+    <string name="pillar_portfolio">Portföy Hakları</string>
+
+    <string name="severity_safe">GÜVENLİ</string>
+    <string name="severity_caution">DİKKAT</string>
+    <string name="severity_trap">TUZAK</string>
+    <string name="matched_excerpt_label">İşaretlenen Alıntı</string>
+    <string name="counter_clause_label">Karşı Madde Revizyonu</string>
+    <string name="copy_counter_clause">Revizyonu Kopyala</string>
+    <string name="copied_snackbar">Karşı madde panoya kopyalandı</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">Risk Isı Haritası ve Sektör Ön Ayarları</string>
+    <string name="industry_preset_label">İçerik Üreticisi Alanı</string>
+    <string name="preset_ugc">UGC İçerik Üreticisi</string>
+    <string name="preset_design">Tasarım Stüdyosu</string>
+    <string name="preset_software">Yazılım</string>
+    <string name="preset_consulting">Danışmanlık</string>
+    <string name="comparison_matrix_title">Geçmiş Müşteri Şartları Matrisi (Pro)</string>
+    <string name="comparison_unlock_hint">Kaydedilen sözleşmeleri yan yana karşılaştırmak için Pro\'yu açın.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">Sözleşme Kasası ve Son Tarihler</string>
+    <string name="vault_empty">Henüz kaydedilmiş sözleşme yok. Net-30 son tarihlerini takip etmek için aktif taramanızı kaydedin.</string>
+    <string name="vault_export_csv">CSV Dışa Aktar</string>
+    <string name="vault_export_json">JSON Dışa Aktar</string>
+    <string name="vault_import_json">JSON İçe Aktar</string>
+    <string name="vault_load_deal">Anlaşmayı Yükle</string>
+    <string name="vault_delete_deal">Sil</string>
+    <string name="vault_saved_snackbar">Anlaşma ClauseCraft Kasasına kaydedildi</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Gemini 2.5 Flash YZ Revizyon Paketi</string>
+    <string name="ai_generating">Gemini 2.5 Flash ile maddeler analiz ediliyor…</string>
+    <string name="ai_offline_badge">Çevrimdışı Önizleme Modu — deterministik madde paketi</string>
+    <string name="ai_live_badge">Canlı Gemini 2.5 Flash Yapılandırılmış Çıktı</string>
+    <string name="ai_run_button">Derin Revizyon Oluştur</string>
+    <string name="ai_export_pdf_button">Markalı PDF Notu Dışa Aktar</string>
+    <string name="ai_export_docx_md_button">DOCX Uyumlu Markdown Dışa Aktar</string>
+    <string name="ai_pro_gate_title">Pro Özellik: Çok Modlu YZ Revizyonu ve Markalı PDF Notu</string>
+    <string name="ai_pro_gate_body">Yapılandırılmış IP istisnaları, fesih ücreti maddeleri, revizyon sınırları ve markalı müşteri PDF notları oluşturun.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">ClauseCraft Pro Stüdyo</string>
+    <string name="paywall_subtitle">Gemini 2.5 Flash revizyonları ve markalı müşteri paketleriyle her marka anlaşmasını, NDA\'yı ve SOW\'u koruyun.</string>
+    <string name="plan_yearly_title">Yıllık Stüdyo Kartı</string>
+    <string name="plan_yearly_price">$39.99 / yıl</string>
+    <string name="plan_best_value">EN İYİ DEĞER</string>
+    <string name="plan_monthly_title">Aylık Kart</string>
+    <string name="plan_monthly_price">$6.99 / ay</string>
+    <string name="plan_lifetime_title">Ömür Boyu Erişim</string>
+    <string name="plan_lifetime_price">$69.99 tek seferlik</string>
+    <string name="paywall_subscribe_cta">Devam Et</string>
+    <string name="paywall_restore_cta">Satın Alımları Geri Yükle</string>
+    <string name="billing_status_idle">Play Faturalandırma v8 hazır</string>
+    <string name="billing_status_pending">Satın alma onayı bekleniyor — tamamlandığında Pro açılır.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Stüdyo Ayarları ve Senkronizasyon</string>
+    <string name="settings_theme_label">Görünüm</string>
+    <string name="theme_system">Sistem</string>
+    <string name="theme_light">Açık</string>
+    <string name="theme_dark">Koyu</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk</string>
+    <string name="settings_language_label">Uygulama Dili</string>
+    <string name="language_system">Sistem Varsayılanı</string>
+    <string name="settings_cloud_sync_title">İsteğe Bağlı Çoklu Cihaz Bulut Kasası</string>
+    <string name="settings_cloud_sync_subtitle">Pro sözleşmelerini Firebase Kiracı Kimlik Doğrulaması ile senkronize etmek için Google ile oturum açın.</string>
+    <string name="settings_sign_in_google">Google ile Oturum Aç</string>
+    <string name="settings_sign_out">Oturumu Kapat</string>
+    <string name="settings_sync_now">Kasayı Şimdi Senkronize Et</string>
+    <string name="settings_debug_pro_preview">QA / Hata Ayıklama Pro Önizlemesi</string>
+    <string name="settings_privacy_policy">Gizlilik Politikası</string>
+    <string name="settings_legal_disclaimer">Yalnızca bilgilendirme amaçlı sözleşme risk puanlamasıdır — hukuki tavsiye niteliği taşımaz.</string>
+    <string name="status_empty_contract">8 içerik üreticisi risk sütununu analiz etmek için sözleşme metni girin veya içe aktarın.</string>
+    <string name="error_generic_retry">Tekrar Dene</string>
+</resources>

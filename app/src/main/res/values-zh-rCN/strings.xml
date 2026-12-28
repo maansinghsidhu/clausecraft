@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">NDA 与知识产权风险工作室</string>
+    <string name="shortcut_scan_short">扫描合同</string>
+    <string name="shortcut_scan_long">扫描合同或 NDA</string>
+    <string name="shortcut_sim_short">费率模拟器</string>
+    <string name="shortcut_sim_long">打开需求蔓延费率模拟器</string>
+    <string name="widget_description">追踪待处理的 Net-30 账期与中止费合同截止日期</string>
+    <string name="widget_title">ClauseCraft 截止日期</string>
+    <string name="widget_empty">暂无已保存的合同。点击即可扫描 NDA 或 SOW。</string>
+    <string name="widget_score_badge">评分 %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">中止费 %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">打开合同保险库</string>
+    <string name="cd_open_heatmap">打开 8 维度风险热力图</string>
+    <string name="cd_open_settings">打开工作室设置</string>
+    <string name="cd_upgrade_pro">升级至 ClauseCraft Pro</string>
+    <string name="cd_copy_snippet">复制修订条款片段</string>
+    <string name="cd_expand_clause">展开或收起条款抽屉</string>
+    <string name="cd_decrease_revisions">减少修改次数</string>
+    <string name="cd_increase_revisions">增加修改次数</string>
+    <string name="cd_decrease_net_days">减少账期天数</string>
+    <string name="cd_increase_net_days">增加账期天数</string>
+
+    <string name="pro_badge_active">PRO 已激活</string>
+    <string name="pro_badge_unlock">升级 PRO</string>
+    <string name="vault_button">保险库</string>
+    <string name="heatmap_button">热力图</string>
+    <string name="scan_cta">分析合同</string>
+    <string name="import_pdf_cta">导入 PDF</string>
+    <string name="import_photo_cta">选择图片</string>
+    <string name="save_vault_cta">存入保险库</string>
+    <string name="export_markdown_cta">导出摘要</string>
+    <string name="ai_redline_cta">AI 修订方案包</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">合同与 NDA 导入</string>
+    <string name="contract_title_label">合作标题</string>
+    <string name="client_name_label">客户 / 品牌方</string>
+    <string name="contract_text_label">粘贴合同、NDA 或 SOW 正文</string>
+    <string name="contract_text_hint">粘贴条款文本，或从 Gmail、Slack、Drive 导入 PDF 或截图…</string>
+    <string name="sample_ugc_trap">UGC 品牌陷阱</string>
+    <string name="sample_design_sow">设计 SOW</string>
+    <string name="sample_balanced_msa">均衡工作室 MSA</string>
+    <string name="shared_intent_loaded">已从 Android 分享加载合同</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">合作安全评分</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">创作者安全</string>
+    <string name="grade_caution">建议协商条款</string>
+    <string name="grade_trap">高风险陷阱</string>
+    <string name="risk_heatstrip_title">8 维度风险热力条</string>
+    <string name="risk_heatstrip_subtitle">点击任意分段即可查看对应的条款抽屉</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">需求蔓延收益曲线</string>
+    <string name="yield_curve_subtitle">拖动曲线或步进控件，压力测试实际到手时薪</string>
+    <string name="metric_effective_rate">实际到手时薪</string>
+    <string name="metric_worst_case_rate">最坏情况时薪</string>
+    <string name="metric_kill_fee_payout">中止费保底</string>
+    <string name="metric_cash_drag">回款等待损耗</string>
+    <string name="rate_per_hour">$%1$d/小时</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">预计修改轮次：%1$d</string>
+    <string name="net_days_label">付款账期：Net-%1$d</string>
+    <string name="fee_input_label">项目费用 ($)</string>
+    <string name="hours_input_label">预计工时</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">职务作品与知识产权</string>
+    <string name="pillar_license">永久授权</string>
+    <string name="pillar_kill_fee">项目中止费</string>
+    <string name="pillar_net_terms">净付款账期</string>
+    <string name="pillar_non_compete">竞业限制</string>
+    <string name="pillar_revisions">无限次修改</string>
+    <string name="pillar_indemnity">赔偿责任上限</string>
+    <string name="pillar_portfolio">作品集展示权</string>
+
+    <string name="severity_safe">安全</string>
+    <string name="severity_caution">注意</string>
+    <string name="severity_trap">陷阱</string>
+    <string name="matched_excerpt_label">标记摘录</string>
+    <string name="counter_clause_label">对等修订条款</string>
+    <string name="copy_counter_clause">复制修订条款</string>
+    <string name="copied_snackbar">已将对等修订条款复制到剪贴板</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">风险热力图与行业预设</string>
+    <string name="industry_preset_label">创作者领域</string>
+    <string name="preset_ugc">UGC 创作者</string>
+    <string name="preset_design">设计工作室</string>
+    <string name="preset_software">软件开发</string>
+    <string name="preset_consulting">咨询顾问</string>
+    <string name="comparison_matrix_title">历史客户条款对比矩阵 (Pro)</string>
+    <string name="comparison_unlock_hint">解锁 Pro 即可并排对比已保存的合同。</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">合同保险库与截止日期</string>
+    <string name="vault_empty">暂无已保存的合同。保存当前扫描结果即可追踪 Net-30 截止日期。</string>
+    <string name="vault_export_csv">导出 CSV</string>
+    <string name="vault_export_json">导出 JSON</string>
+    <string name="vault_import_json">导入 JSON</string>
+    <string name="vault_load_deal">加载合同</string>
+    <string name="vault_delete_deal">删除</string>
+    <string name="vault_saved_snackbar">已将合作保存到 ClauseCraft 保险库</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Gemini 2.5 Flash 修订方案包</string>
+    <string name="ai_generating">正在使用 Gemini 2.5 Flash 分析条款…</string>
+    <string name="ai_offline_badge">离线预览模式 — 确定性条款方案包</string>
+    <string name="ai_live_badge">实时 Gemini 2.5 Flash 结构化输出</string>
+    <string name="ai_run_button">生成深度修订建议</string>
+    <string name="ai_export_pdf_button">导出品牌 PDF 备忘录</string>
+    <string name="ai_export_docx_md_button">导出 DOCX 就绪 Markdown</string>
+    <string name="ai_pro_gate_title">Pro 功能：多模态 AI 修订与品牌 PDF 备忘录</string>
+    <string name="ai_pro_gate_body">生成结构化知识产权保留条款、中止费补充条款、修改次数上限及品牌客户 PDF 备忘录。</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">ClauseCraft Pro 工作室</string>
+    <string name="paywall_subtitle">借助 Gemini 2.5 Flash 修订建议与品牌客户方案包，保护每一份品牌合作、NDA 与 SOW。</string>
+    <string name="plan_yearly_title">年度工作室通行证</string>
+    <string name="plan_yearly_price">$39.99 / 年</string>
+    <string name="plan_best_value">超值之选</string>
+    <string name="plan_monthly_title">月度通行证</string>
+    <string name="plan_monthly_price">$6.99 / 月</string>
+    <string name="plan_lifetime_title">终身买断解锁</string>
+    <string name="plan_lifetime_price">$69.99 一次性买断</string>
+    <string name="paywall_subscribe_cta">继续</string>
+    <string name="paywall_restore_cta">恢复购买</string>
+    <string name="billing_status_idle">Play Billing v8 已就绪</string>
+    <string name="billing_status_pending">购买待确认 — 结算完成后将自动解锁 Pro。</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">工作室设置与同步</string>
+    <string name="settings_theme_label">外观</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_dynamic_color">Material You 动态配色</string>
+    <string name="settings_language_label">应用语言</string>
+    <string name="language_system">系统默认</string>
+    <string name="settings_cloud_sync_title">可选多设备云端保险库</string>
+    <string name="settings_cloud_sync_subtitle">使用 Google 登录，通过 Firebase 租户认证同步 Pro 合同。</string>
+    <string name="settings_sign_in_google">使用 Google 登录</string>
+    <string name="settings_sign_out">退出登录</string>
+    <string name="settings_sync_now">立即同步保险库</string>
+    <string name="settings_debug_pro_preview">QA / 调试 Pro 预览</string>
+    <string name="settings_privacy_policy">隐私政策</string>
+    <string name="settings_legal_disclaimer">仅提供参考性合同风险评分 — 不构成法律意见。</string>
+    <string name="status_empty_contract">输入或导入合同文本，即可分析 8 大创作者风险维度。</string>
+    <string name="error_generic_retry">重试</string>
+</resources>

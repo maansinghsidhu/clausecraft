@@ -1,0 +1,16 @@
+Detecte apropriações de PI, licenças perpétuas, falta de taxas de rescisão e armadilhas de revisões ilimitadas antes de assinar.
+
+O ClauseCraft é um estúdio dedicado à análise de contratos e cláusulas de PI para criadores UGC, designers, desenvolvedores e consultores.
+
+ESTÚDIO GRATUITO OFFLINE (SEM LOGIN, SEM ANÚNCIOS)
+• Cartão de pontuação de 8 pilares: Analisa transferência de PI, licenças perpétuas, taxas de rescisão, prazos Net-15/30/60, exclusividade, revisões ilimitadas, limites de indenização e direitos de portfólio.
+• Curva interativa de escopo excedido: Arraste rodadas de revisão ou dias de pagamento para ver o impacto na sua taxa horária líquida real.
+• Mapa de calor de riscos e gaveta de cláusulas: Inspecione trechos sinalizados e copie contra-cláusulas em linguagem clara em um toque.
+• Compartilhamento Android e widget Glance: Envie contratos do Gmail ou Slack e acompanhe prazos Net-30 na tela inicial.
+
+CLAUSECRAFT PRO
+• Redator com Gemini 2.5 Flash: Gera exclusões de PI estruturadas, cláusulas de rescisão, limites de revisão e aditivos de atraso.
+• Exportação de notas em PDF com marca do cliente e pacotes Markdown prontos para DOCX.
+• Matriz de comparação histórica de termos de clientes e sincronização opcional com Firebase Cloud Vault.
+
+Avaliação de risco contratual puramente informativa — não constitui aconselhamento jurídico.

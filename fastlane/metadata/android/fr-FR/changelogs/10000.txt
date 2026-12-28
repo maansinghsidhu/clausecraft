@@ -1,0 +1,5 @@
+Version commerciale initiale (1.0.0) :
+- Scanner hors-ligne à 8 piliers pour contrats freelance
+- Simulateur de taux et bande thermique de risque
+- Import de PDF/image via partage et widget Glance
+- Redlines structurés Pro avec Gemini 2.5 Flash et export PDF

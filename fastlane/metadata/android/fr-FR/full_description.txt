@@ -1,0 +1,16 @@
+Détectez les cessions de propriété intellectuelle, licences perpétuelles, absences d'indemnité de résiliation et pièges de révision avant de signer.
+
+ClauseCraft est un studio d'analyse de contrats et de clauses IP pour créateurs UGC, designers, développeurs et consultants indépendants.
+
+STUDIO HORS-LIGNE GRATUIT (SANS CONNEXION, SANS PUB)
+• Tableau de score à 8 piliers : Analyse les transferts IP, licences perpétuelles exclusives, indemnités de résiliation, conditions de paiement Net-15/30/60, exclusivité, révisions illimitées, plafonds d'indemnisation et droits de portfolio.
+• Courbe de rendement interactive : Glissez les révisions ou les jours de paiement pour voir l'impact sur votre taux horaire net réel.
+• Carte thermique des risques et tiroir de clauses : Inspectez les extraits signalés et copiez des contre-clauses claires en un toque.
+• Partage Android et widget Glance : Envoyez des contrats depuis Gmail ou Slack et suivez vos échéances Net-30 sur l'écran d'accueil.
+
+CLAUSECRAFT PRO
+• Rédacteur Gemini 2.5 Flash : Génère des exceptions IP structurées, clauses d'indemnité, limites de révision et avenants de retard.
+• Exportation de notes PDF de marque et packs Markdown compatibles DOCX.
+• Matrice de comparaison historique des termes clients et synchronisation optionnelle Cloud Vault.
+
+Évaluation des risques contractuels à titre informatif uniquement — aucun avis juridique.

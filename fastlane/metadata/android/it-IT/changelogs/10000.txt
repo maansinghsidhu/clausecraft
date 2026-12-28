@@ -1,0 +1,5 @@
+Prima versione commerciale (1.0.0):
+- Scanner offline al 100% per contratti freelance e NDA su 8 pilastri di rischio
+- Curva interattiva Scope-Creep e barra termica dei rischi
+- Importazione PDF/immagini da Condivisione Android e widget Glance per le scadenze
+- Redline strutturati Pro con Gemini 2.5 Flash ed esportazione memo PDF personalizzato

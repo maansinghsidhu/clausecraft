@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="scan_contract"
+        android:shortcutLongLabel="@string/shortcut_scan_long"
+        android:shortcutShortLabel="@string/shortcut_scan_short">
+        <intent
+            android:action="com.northfield.clausecraft.ACTION_SCAN"
+            android:targetClass="com.northfield.clausecraft.MainActivity"
+            android:targetPackage="com.northfield.clausecraft" />
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="rate_simulator"
+        android:shortcutLongLabel="@string/shortcut_sim_long"
+        android:shortcutShortLabel="@string/shortcut_sim_short">
+        <intent
+            android:action="com.northfield.clausecraft.ACTION_SIMULATOR"
+            android:targetClass="com.northfield.clausecraft.MainActivity"
+            android:targetPackage="com.northfield.clausecraft" />
+    </shortcut>
+</shortcuts>

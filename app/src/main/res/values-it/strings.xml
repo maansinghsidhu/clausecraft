@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">Studio rischi NDA e IP</string>
+    <string name="shortcut_scan_short">Scansiona contratto</string>
+    <string name="shortcut_scan_long">Scansiona contratto o NDA</string>
+    <string name="shortcut_sim_short">Simulatore tariffa</string>
+    <string name="shortcut_sim_long">Apri simulatore tariffa scope creep</string>
+    <string name="widget_description">Monitora le scadenze Net-30 e le penali di recesso dei contratti</string>
+    <string name="widget_title">Scadenze ClauseCraft</string>
+    <string name="widget_empty">Nessun contratto salvato. Tocca per analizzare un NDA o SOW.</string>
+    <string name="widget_score_badge">Punteggio %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">Recesso %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">Apri archivio contratti</string>
+    <string name="cd_open_heatmap">Apri mappa rischi a 8 pilastri</string>
+    <string name="cd_open_settings">Apri impostazioni studio</string>
+    <string name="cd_upgrade_pro">Passa a ClauseCraft Pro</string>
+    <string name="cd_copy_snippet">Copia clausola correttiva</string>
+    <string name="cd_expand_clause">Espandi o comprimi riquadro clausola</string>
+    <string name="cd_decrease_revisions">Diminuisci revisioni</string>
+    <string name="cd_increase_revisions">Aumenta revisioni</string>
+    <string name="cd_decrease_net_days">Diminuisci giorni pagamento netto</string>
+    <string name="cd_increase_net_days">Aumenta giorni pagamento netto</string>
+
+    <string name="pro_badge_active">PRO ATTIVO</string>
+    <string name="pro_badge_unlock">PASSA A PRO</string>
+    <string name="vault_button">Archivio</string>
+    <string name="heatmap_button">Mappa rischi</string>
+    <string name="scan_cta">Analizza contratto</string>
+    <string name="import_pdf_cta">Importa PDF</string>
+    <string name="import_photo_cta">Scegli foto</string>
+    <string name="save_vault_cta">Salva in archivio</string>
+    <string name="export_markdown_cta">Esporta riepilogo</string>
+    <string name="ai_redline_cta">Pacchetto Redline IA</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">Acquisizione contratto e NDA</string>
+    <string name="contract_title_label">Titolo accordo</string>
+    <string name="client_name_label">Cliente / Brand</string>
+    <string name="contract_text_label">Incolla testo di contratto, NDA o SOW</string>
+    <string name="contract_text_hint">Incolla clausole o importa un PDF o screenshot da Gmail, Slack o Drive…</string>
+    <string name="sample_ugc_trap">Trappola brand UGC</string>
+    <string name="sample_design_sow">SOW di design</string>
+    <string name="sample_balanced_msa">MSA studio equilibrato</string>
+    <string name="shared_intent_loaded">Contratto caricato da Condivisione Android</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">Punteggio sicurezza accordo</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">Sicuro per creator</string>
+    <string name="grade_caution">Negozia termini</string>
+    <string name="grade_trap">Trappola ad alto rischio</string>
+    <string name="risk_heatstrip_title">Barra rischi a 8 pilastri</string>
+    <string name="risk_heatstrip_subtitle">Tocca un segmento per ispezionare la relativa clausola</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">Curva di resa Scope-Creep</string>
+    <string name="yield_curve_subtitle">Trascina la curva o i controlli per testare la tariffa oraria netta</string>
+    <string name="metric_effective_rate">Tariffa netta</string>
+    <string name="metric_worst_case_rate">Scenario peggiore</string>
+    <string name="metric_kill_fee_payout">Soglia penale recesso</string>
+    <string name="metric_cash_drag">Costo attesa incasso</string>
+    <string name="rate_per_hour">$%1$d/ora</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">Revisioni previste: %1$d</string>
+    <string name="net_days_label">Termini di pagamento: Net-%1$d</string>
+    <string name="fee_input_label">Compenso progetto ($)</string>
+    <string name="hours_input_label">Ore stimate</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">Opera su commissione e IP</string>
+    <string name="pillar_license">Licenza perpetua</string>
+    <string name="pillar_kill_fee">Penale di recesso</string>
+    <string name="pillar_net_terms">Termini pagamento netto</string>
+    <string name="pillar_non_compete">Patto di non concorrenza</string>
+    <string name="pillar_revisions">Revisioni illimitate</string>
+    <string name="pillar_indemnity">Tetto manleva</string>
+    <string name="pillar_portfolio">Diritti portfolio</string>
+
+    <string name="severity_safe">SICURO</string>
+    <string name="severity_caution">ATTENZIONE</string>
+    <string name="severity_trap">TRAPPOLA</string>
+    <string name="matched_excerpt_label">Estratto segnalato</string>
+    <string name="counter_clause_label">Contro-clausola correttiva</string>
+    <string name="copy_counter_clause">Copia redline</string>
+    <string name="copied_snackbar">Contro-clausola copiata negli appunti</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">Mappa rischi e preset di settore</string>
+    <string name="industry_preset_label">Settore creator</string>
+    <string name="preset_ugc">Creator UGC</string>
+    <string name="preset_design">Studio design</string>
+    <string name="preset_software">Software</string>
+    <string name="preset_consulting">Consulenza</string>
+    <string name="comparison_matrix_title">Matrice storica termini clienti (Pro)</string>
+    <string name="comparison_unlock_hint">Sblocca Pro per confrontare affiancati i contratti salvati.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">Archivio contratti e scadenze</string>
+    <string name="vault_empty">Nessun contratto salvato. Salva la scansione attiva per monitorare le scadenze Net-30.</string>
+    <string name="vault_export_csv">Esporta CSV</string>
+    <string name="vault_export_json">Esporta JSON</string>
+    <string name="vault_import_json">Importa JSON</string>
+    <string name="vault_load_deal">Carica accordo</string>
+    <string name="vault_delete_deal">Elimina</string>
+    <string name="vault_saved_snackbar">Accordo salvato nell\'archivio ClauseCraft</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Pacchetto Redline Gemini 2.5 Flash</string>
+    <string name="ai_generating">Analisi delle clausole con Gemini 2.5 Flash in corso…</string>
+    <string name="ai_offline_badge">Modalità anteprima offline — pacchetto clausole deterministico</string>
+    <string name="ai_live_badge">Output strutturato Gemini 2.5 Flash live</string>
+    <string name="ai_run_button">Genera Redline avanzato</string>
+    <string name="ai_export_pdf_button">Esporta memo PDF personalizzato</string>
+    <string name="ai_export_docx_md_button">Esporta Markdown pronto per DOCX</string>
+    <string name="ai_pro_gate_title">Funzione Pro: Redline IA multimodale e memo PDF personalizzato</string>
+    <string name="ai_pro_gate_body">Genera clausole strutturate di riserva IP, inserimenti per penale di recesso, limiti alle revisioni e memo PDF per il cliente.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">ClauseCraft Pro Studio</string>
+    <string name="paywall_subtitle">Proteggi ogni accordo con brand, NDA e SOW grazie ai redline Gemini 2.5 Flash e ai pacchetti PDF per clienti.</string>
+    <string name="plan_yearly_title">Pass Studio Annuale</string>
+    <string name="plan_yearly_price">$39.99 / anno</string>
+    <string name="plan_best_value">MIGLIOR VALORE</string>
+    <string name="plan_monthly_title">Pass Mensile</string>
+    <string name="plan_monthly_price">$6.99 / mese</string>
+    <string name="plan_lifetime_title">Sblocco a vita</string>
+    <string name="plan_lifetime_price">$69.99 una tantum</string>
+    <string name="paywall_subscribe_cta">Continua</string>
+    <string name="paywall_restore_cta">Ripristina acquisti</string>
+    <string name="billing_status_idle">Play Billing v8 pronto</string>
+    <string name="billing_status_pending">Conferma acquisto in sospeso — Pro si sbloccherà al completamento.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Impostazioni Studio e sincronizzazione</string>
+    <string name="settings_theme_label">Aspetto</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Chiaro</string>
+    <string name="theme_dark">Scuro</string>
+    <string name="settings_dynamic_color">Colore dinamico Material You</string>
+    <string name="settings_language_label">Lingua app</string>
+    <string name="language_system">Predefinita di sistema</string>
+    <string name="settings_cloud_sync_title">Archivio cloud multi-dispositivo facoltativo</string>
+    <string name="settings_cloud_sync_subtitle">Accedi con Google per sincronizzare i contratti Pro tramite Firebase Tenant Auth.</string>
+    <string name="settings_sign_in_google">Accedi con Google</string>
+    <string name="settings_sign_out">Esci</string>
+    <string name="settings_sync_now">Sincronizza archivio ora</string>
+    <string name="settings_debug_pro_preview">Anteprima Pro QA / Debug</string>
+    <string name="settings_privacy_policy">Informativa sulla privacy</string>
+    <string name="settings_legal_disclaimer">Solo valutazione informativa del rischio contrattuale — non costituisce consulenza legale.</string>
+    <string name="status_empty_contract">Inserisci o importa il testo del contratto per analizzare gli 8 pilastri di rischio.</string>
+    <string name="error_generic_retry">Riprova</string>
+</resources>

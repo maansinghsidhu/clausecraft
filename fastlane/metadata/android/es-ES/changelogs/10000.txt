@@ -1,0 +1,5 @@
+Lanzamiento comercial inicial (1.0.0):
+- Escáner offline de 8 pilares para contratos freelance y NDA
+- Simulador de curva de rendimiento y franja térmica de riesgo
+- Integra PDF/imagen desde compartir de Android y widget Glance
+- Revisiones estructuradas con Gemini 2.5 Flash Pro y exportación PDF

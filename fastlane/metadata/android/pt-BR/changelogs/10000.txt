@@ -1,0 +1,5 @@
+Lançamento comercial inicial (1.0.0):
+- Scanner offline de 8 pilares para contratos e NDA
+- Simulador de curva de rendimento e faixa térmica de risco
+- Suporte a PDF/imagem via compartilhamento e widget Glance
+- Redlines estruturados Pro com Gemini 2.5 Flash e exportação PDF

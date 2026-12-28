@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">Estúdio de Risco de NDA e PI</string>
+    <string name="shortcut_scan_short">Escanear contrato</string>
+    <string name="shortcut_scan_long">Escanear contrato ou NDA</string>
+    <string name="shortcut_sim_short">Simulador de taxas</string>
+    <string name="shortcut_sim_long">Abrir simulador de taxas por escopo excedido</string>
+    <string name="widget_description">Acompanhe prazos de pagamento Net-30 e taxas de rescisão</string>
+    <string name="widget_title">Prazos ClauseCraft</string>
+    <string name="widget_empty">Nenhum contrato salvo. Toque para escanear um NDA ou SOW.</string>
+    <string name="widget_score_badge">Pontuação %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">Rescisão %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">Abrir cofre de contratos</string>
+    <string name="cd_open_heatmap">Abrir mapa de calor de 8 pilares</string>
+    <string name="cd_open_settings">Abrir configurações do estúdio</string>
+    <string name="cd_upgrade_pro">Atualizar para ClauseCraft Pro</string>
+    <string name="cd_copy_snippet">Copiar trecho de revisão</string>
+    <string name="cd_expand_clause">Alternar gaveta de cláusulas</string>
+    <string name="cd_decrease_revisions">Reduzir revisões</string>
+    <string name="cd_increase_revisions">Aumentar revisões</string>
+    <string name="cd_decrease_net_days">Reduzir dias de pagamento líquido</string>
+    <string name="cd_increase_net_days">Aumentar dias de pagamento líquido</string>
+
+    <string name="pro_badge_active">PRO ATIVO</string>
+    <string name="pro_badge_unlock">SER PRO</string>
+    <string name="vault_button">Cofre</string>
+    <string name="heatmap_button">Mapa de calor</string>
+    <string name="scan_cta">Analisar contrato</string>
+    <string name="import_pdf_cta">Importar PDF</string>
+    <string name="import_photo_cta">Seletor de fotos</string>
+    <string name="save_vault_cta">Salvar no cofre</string>
+    <string name="export_markdown_cta">Exportar resumo</string>
+    <string name="ai_redline_cta">Pacote de revisão IA</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">Ingestão de contratos e NDA</string>
+    <string name="contract_title_label">Título do acordo</string>
+    <string name="client_name_label">Cliente / Marca</string>
+    <string name="contract_text_label">Colar texto de contrato, NDA ou SOW</string>
+    <string name="contract_text_hint">Cole cláusulas ou importe um PDF/captura do Gmail, Slack ou Drive…</string>
+    <string name="sample_ugc_trap">Armadilha de marca UGC</string>
+    <string name="sample_design_sow">SOW de design</string>
+    <string name="sample_balanced_msa">MSA de estúdio equilibrado</string>
+    <string name="shared_intent_loaded">Contrato carregado do compartilhamento do Android</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">Pontuação de segurança do acordo</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">Seguro para criador</string>
+    <string name="grade_caution">Negociar termos</string>
+    <string name="grade_trap">Armadilha de alto risco</string>
+    <string name="risk_heatstrip_title">Faixa térmica de risco de 8 pilares</string>
+    <string name="risk_heatstrip_subtitle">Toque em qualquer segmento para inspecionar sua gaveta de cláusulas</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">Curva de rendimento por escopo excedido</string>
+    <string name="yield_curve_subtitle">Arraste a curva ou os controles para testar a taxa líquida</string>
+    <string name="metric_effective_rate">Taxa líquida real</string>
+    <string name="metric_worst_case_rate">Taxa no pior caso</string>
+    <string name="metric_kill_fee_payout">Piso de taxa de rescisão</string>
+    <string name="metric_cash_drag">Atraso de fluxo de caixa</string>
+    <string name="rate_per_hour">$%1$d/h</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">Revisões projetadas: %1$d</string>
+    <string name="net_days_label">Termos de pagamento líquido: Net-%1$d</string>
+    <string name="fee_input_label">Taxa do projeto ($)</string>
+    <string name="hours_input_label">Horas estimadas</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">Obra por encomenda e PI</string>
+    <string name="pillar_license">Licença perpétua</string>
+    <string name="pillar_kill_fee">Taxa de rescisão</string>
+    <string name="pillar_net_terms">Termos de pagamento líquido</string>
+    <string name="pillar_non_compete">Não concorrência</string>
+    <string name="pillar_revisions">Revisões ilimitadas</string>
+    <string name="pillar_indemnity">Limite de indenização</string>
+    <string name="pillar_portfolio">Direitos de portfólio</string>
+
+    <string name="severity_safe">SEGURO</string>
+    <string name="severity_caution">CUIDADO</string>
+    <string name="severity_trap">ARMADILHA</string>
+    <string name="matched_excerpt_label">Trecho sinalizado</string>
+    <string name="counter_clause_label">Revisão de contra-cláusula</string>
+    <string name="copy_counter_clause">Copiar revisão</string>
+    <string name="copied_snackbar">Contra-cláusula copiada para a área de transferência</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">Mapa de calor de risco e predefinições da indústria</string>
+    <string name="industry_preset_label">Especialidade de criador</string>
+    <string name="preset_ugc">Criador UGC</string>
+    <string name="preset_design">Estúdio de design</string>
+    <string name="preset_software">Software</string>
+    <string name="preset_consulting">Consultoria</string>
+    <string name="comparison_matrix_title">Matriz histórica de termos de clientes (Pro)</string>
+    <string name="comparison_unlock_hint">Desbloqueie o Pro para comparar contratos salvos lado a lado.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">Cofre de contratos e prazos</string>
+    <string name="vault_empty">Nenhum contrato salvo. Salve sua análise ativa para acompanhar prazos Net-30.</string>
+    <string name="vault_export_csv">Exportar CSV</string>
+    <string name="vault_export_json">Exportar JSON</string>
+    <string name="vault_import_json">Importar JSON</string>
+    <string name="vault_load_deal">Carregar acordo</string>
+    <string name="vault_delete_deal">Excluir</string>
+    <string name="vault_saved_snackbar">Acordo salvo no cofre do ClauseCraft</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Pacote de revisão Gemini 2.5 Flash IA</string>
+    <string name="ai_generating">Analisando cláusulas com Gemini 2.5 Flash…</string>
+    <string name="ai_offline_badge">Modo de prévia offline — pacote determinístico</string>
+    <string name="ai_live_badge">Resultados estruturados do Gemini 2.5 Flash ao vivo</string>
+    <string name="ai_run_button">Gerar revisão profunda</string>
+    <string name="ai_export_pdf_button">Exportar nota PDF da marca</string>
+    <string name="ai_export_docx_md_button">Exportar Markdown compatível com DOCX</string>
+    <string name="ai_pro_gate_title">Recurso Pro: Revisão IA multimodal e nota PDF</string>
+    <string name="ai_pro_gate_body">Gere exclusões de PI estruturadas, cláusulas de rescisão, limites de revisão e notas PDF para clientes.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">Estúdio ClauseCraft Pro</string>
+    <string name="paywall_subtitle">Proteja cada acordo de marca, NDA e SOW com revisões do Gemini 2.5 Flash e pacotes para clientes.</string>
+    <string name="plan_yearly_title">Passe anual do estúdio</string>
+    <string name="plan_yearly_price">$39.99 / ano</string>
+    <string name="plan_best_value">MELHOR VALOR</string>
+    <string name="plan_monthly_title">Passe mensal</string>
+    <string name="plan_monthly_price">$6.99 / mês</string>
+    <string name="plan_lifetime_title">Acesso vitalício</string>
+    <string name="plan_lifetime_price">$69.99 pagamento único</string>
+    <string name="paywall_subscribe_cta">Continuar</string>
+    <string name="paywall_restore_cta">Restaurar compras</string>
+    <string name="billing_status_idle">Google Play Billing v8 pronto</string>
+    <string name="billing_status_pending">Compra pendente de confirmação — Pro será desbloqueado ao concluir.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Configurações do estúdio e sincronização</string>
+    <string name="settings_theme_label">Aparência</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+    <string name="settings_dynamic_color">Cor dinâmica Material You</string>
+    <string name="settings_language_label">Idioma do aplicativo</string>
+    <string name="language_system">Padrão do sistema</string>
+    <string name="settings_cloud_sync_title">Cofre em nuvem multi-dispositivo opcional</string>
+    <string name="settings_cloud_sync_subtitle">Faça login com o Google para sincronizar contratos Pro via Firebase.</string>
+    <string name="settings_sign_in_google">Entrar com o Google</string>
+    <string name="settings_sign_out">Sair</string>
+    <string name="settings_sync_now">Sincronizar cofre agora</string>
+    <string name="settings_debug_pro_preview">Prévia QA / Depuração Pro</string>
+    <string name="settings_privacy_policy">Política de privacidade</string>
+    <string name="settings_legal_disclaimer">Pontuação de risco contratual informativa apenas — não constitui aconselhamento jurídico.</string>
+    <string name="status_empty_contract">Insira ou importe o texto de um contrato para analisar 8 pilares de risco para criadores.</string>
+    <string name="error_generic_retry">Tentar novamente</string>
+</resources>

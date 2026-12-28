@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ClauseCraft</string>
+    <string name="app_tagline">NDA- &amp; IP-Risiko-Studio</string>
+    <string name="shortcut_scan_short">Vertrag scannen</string>
+    <string name="shortcut_scan_long">Vertrag oder NDA scannen</string>
+    <string name="shortcut_sim_short">Honorarsimulator</string>
+    <string name="shortcut_sim_long">Honorarsimulator für Zusatzaufwand öffnen</string>
+    <string name="widget_description">Net-30-Fristen und Ausfallgebühren im Blick behalten</string>
+    <string name="widget_title">ClauseCraft Fristen</string>
+    <string name="widget_empty">Noch keine Verträge gespeichert. Tippen, um NDA oder SOW zu scannen.</string>
+    <string name="widget_score_badge">Wert %1$d</string>
+    <string name="widget_net_days">Net-%1$d</string>
+    <string name="widget_kill_fee" formatted="false">Ausfall %1$d%%</string>
+
+    <!-- Studio Header & Actions -->
+    <string name="cd_open_vault">Vertragsterminal öffnen</string>
+    <string name="cd_open_heatmap">8-Säulen-Risikohitmap öffnen</string>
+    <string name="cd_open_settings">Studioeinstellungen öffnen</string>
+    <string name="cd_upgrade_pro">Auf ClauseCraft Pro upgraden</string>
+    <string name="cd_copy_snippet">Redlining-Snippet kopieren</string>
+    <string name="cd_expand_clause">Klausel-Drawer umschalten</string>
+    <string name="cd_decrease_revisions">Überarbeitungen verringern</string>
+    <string name="cd_increase_revisions">Überarbeitungen erhöhen</string>
+    <string name="cd_decrease_net_days">Netto-Zahlungstage verringern</string>
+    <string name="cd_increase_net_days">Netto-Zahlungstage erhöhen</string>
+
+    <string name="pro_badge_active">PRO AKTIV</string>
+    <string name="pro_badge_unlock">PRO HOLEN</string>
+    <string name="vault_button">Tresor</string>
+    <string name="heatmap_button">Hitmap</string>
+    <string name="scan_cta">Vertrag analysieren</string>
+    <string name="import_pdf_cta">PDF importieren</string>
+    <string name="import_photo_cta">Foto-Auswahl</string>
+    <string name="save_vault_cta">Im Tresor speichern</string>
+    <string name="export_markdown_cta">Zusammenfassung exportieren</string>
+    <string name="ai_redline_cta">KI-Redlining-Paket</string>
+
+    <!-- Intake & Samples -->
+    <string name="intake_section_title">Vertrags- &amp; NDA-Import</string>
+    <string name="contract_title_label">Projekttitel</string>
+    <string name="client_name_label">Kunde / Marke</string>
+    <string name="contract_text_label">Vertrags-, NDA- oder SOW-Text einfügen</string>
+    <string name="contract_text_hint">Klauseln einfügen oder PDF/Screenshot aus Gmail, Slack oder Drive importieren…</string>
+    <string name="sample_ugc_trap">UGC-Markenfalle</string>
+    <string name="sample_design_sow">Design-SOW</string>
+    <string name="sample_balanced_msa">Ausgewogenes Studio-MSA</string>
+    <string name="shared_intent_loaded">Vertrag über Android-Teilen geladen</string>
+
+    <!-- Deal Safety Score & Heatstrip -->
+    <string name="deal_safety_score_label">Vertragssicherheits-Score</string>
+    <string name="score_out_of_100">%1$d / 100</string>
+    <string name="grade_safe">Creator-sicher</string>
+    <string name="grade_caution">Bedingungen verhandeln</string>
+    <string name="grade_trap">Hohes Risiko / Falle</string>
+    <string name="risk_heatstrip_title">8-Säulen-Risikoleiste</string>
+    <string name="risk_heatstrip_subtitle">Tippen Sie auf ein Segment, um den Klausel-Drawer zu öffnen</string>
+
+    <!-- Interactive Yield Curve & Simulator -->
+    <string name="yield_curve_title">Ertrags-Kurve bei Zusatzaufwand</string>
+    <string name="yield_curve_subtitle">Kurve oder Regler ziehen, um den tatsächlichen Stundensatz zu testen</string>
+    <string name="metric_effective_rate">Effektiver Stundensatz</string>
+    <string name="metric_worst_case_rate">Worst-Case-Satz</string>
+    <string name="metric_kill_fee_payout">Ausfallhonorar-Untergrenze</string>
+    <string name="metric_cash_drag">Zahlungsverzugs-Belastung</string>
+    <string name="rate_per_hour">$%1$d/Std.</string>
+    <string name="currency_usd">$%1$d</string>
+    <string name="percent_value" formatted="false">%1$d%%</string>
+    <string name="revisions_label">Geplante Überarbeitungen: %1$d</string>
+    <string name="net_days_label">Zahlungsbedingungen: Net-%1$d</string>
+    <string name="fee_input_label">Projekthonorar ($)</string>
+    <string name="hours_input_label">Geschätzte Stunden</string>
+
+    <!-- Pillars -->
+    <string name="pillar_ip">Work-for-Hire &amp; IP</string>
+    <string name="pillar_license">Unbeschränkte Lizenz</string>
+    <string name="pillar_kill_fee">Ausfallhonorar</string>
+    <string name="pillar_net_terms">Netto-Zahlungsziele</string>
+    <string name="pillar_non_compete">Wettbewerbsverbot</string>
+    <string name="pillar_revisions">Unbegrenzte Überarbeitungen</string>
+    <string name="pillar_indemnity">Haftungsbeschränkung</string>
+    <string name="pillar_portfolio">Portfolio-Rechte</string>
+
+    <string name="severity_safe">SICHER</string>
+    <string name="severity_caution">VORSICHT</string>
+    <string name="severity_trap">FALLE</string>
+    <string name="matched_excerpt_label">Markierter Auszug</string>
+    <string name="counter_clause_label">Gegenklausel-Redlining</string>
+    <string name="copy_counter_clause">Redline kopieren</string>
+    <string name="copied_snackbar">Gegenklausel in die Zwischenablage kopiert</string>
+
+    <!-- Bottom-Sheet Risk Heatmap -->
+    <string name="heatmap_sheet_title">Risiko-Heatmap &amp; Branchen-Voreinstellungen</string>
+    <string name="industry_preset_label">Creator-Disziplin</string>
+    <string name="preset_ugc">UGC-Creator</string>
+    <string name="preset_design">Designstudio</string>
+    <string name="preset_software">Software</string>
+    <string name="preset_consulting">Beratung</string>
+    <string name="comparison_matrix_title">Historische Kunden-Matrix (Pro)</string>
+    <string name="comparison_unlock_hint">Pro freischalten, um gespeicherte Verträge zu vergleichen.</string>
+
+    <!-- Contract Vault Sheet -->
+    <string name="vault_sheet_title">Vertragstresor &amp; Fristen</string>
+    <string name="vault_empty">Noch keine Verträge gespeichert. Scan speichern, um Net-30-Fristen zu verfolgen.</string>
+    <string name="vault_export_csv">CSV exportieren</string>
+    <string name="vault_export_json">JSON exportieren</string>
+    <string name="vault_import_json">JSON importieren</string>
+    <string name="vault_load_deal">Deal laden</string>
+    <string name="vault_delete_deal">Löschen</string>
+    <string name="vault_saved_snackbar">Deal im ClauseCraft-Tresor gespeichert</string>
+
+    <!-- Pro AI Redline Packet Sheet -->
+    <string name="ai_sheet_title">Gemini 2.5 Flash KI-Redline-Paket</string>
+    <string name="ai_generating">Analysiere Klauseln mit Gemini 2.5 Flash…</string>
+    <string name="ai_offline_badge">Offline-Vorschaumodus — deterministisches Klauselpaket</string>
+    <string name="ai_live_badge">Live Gemini 2.5 Flash strukturierte Ausgabe</string>
+    <string name="ai_run_button">Tiefen-Redline generieren</string>
+    <string name="ai_export_pdf_button">Gebrandetes PDF-Memo exportieren</string>
+    <string name="ai_export_docx_md_button">DOCX-kompatibles Markdown exportieren</string>
+    <string name="ai_pro_gate_title">Pro-Funktion: Multimodales KI-Redline &amp; PDF-Memo</string>
+    <string name="ai_pro_gate_body">Generieren Sie IP-Ausnahmen, Ausfallklauseln, Revisionslimits und gebrandete Kunden-Memos.</string>
+
+    <!-- Paywall Sheet -->
+    <string name="paywall_title">ClauseCraft Pro Studio</string>
+    <string name="paywall_subtitle">Schützen Sie jeden Deal mit Gemini 2.5 Flash Redlines und gebrandeten Kundenpaketen.</string>
+    <string name="plan_yearly_title">Jahres-Studipass</string>
+    <string name="plan_yearly_price">$39.99 / Jahr</string>
+    <string name="plan_best_value">BESTER WERT</string>
+    <string name="plan_monthly_title">Monatspass</string>
+    <string name="plan_monthly_price">$6.99 / Monat</string>
+    <string name="plan_lifetime_title">Unbegrenzter Zugang</string>
+    <string name="plan_lifetime_price">$69.99 einmalig</string>
+    <string name="paywall_subscribe_cta">Weiter</string>
+    <string name="paywall_restore_cta">Käufe wiederherstellen</string>
+    <string name="billing_status_idle">Google Play Billing v8 bereit</string>
+    <string name="billing_status_pending">Kaufbestätigung ausstehend — Pro wird nach Abschluss freigeschaltet.</string>
+
+    <!-- Settings & Cloud Sync Sheet -->
+    <string name="settings_title">Studioeinstellungen &amp; Sync</string>
+    <string name="settings_theme_label">Erscheinungsbild</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="settings_dynamic_color">Material You Dynamische Farbe</string>
+    <string name="settings_language_label">App-Sprache</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="settings_cloud_sync_title">Optionaler Cloud-Tresor für mehrere Geräte</string>
+    <string name="settings_cloud_sync_subtitle">Mit Google anmelden, um Pro-Verträge über Firebase zu synchronisieren.</string>
+    <string name="settings_sign_in_google">Mit Google anmelden</string>
+    <string name="settings_sign_out">Abmelden</string>
+    <string name="settings_sync_now">Tresor jetzt synchronisieren</string>
+    <string name="settings_debug_pro_preview">QA / Pro-Vorschau debuggen</string>
+    <string name="settings_privacy_policy">Datenschutzrichtlinie</string>
+    <string name="settings_legal_disclaimer">Nur informative Vertragsrisiko-Bewertung — keine Rechtsberatung.</string>
+    <string name="status_empty_contract">Vertragstext eingeben oder importieren, um 8 Creator-Risikosäulen zu analysieren.</string>
+    <string name="error_generic_retry">Wiederholen</string>
+</resources>
