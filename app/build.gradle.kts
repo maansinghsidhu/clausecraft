@@ -144,13 +144,19 @@ detekt {
 spotless {
     kotlin {
         target("src/**/*.kt")
-        ktlint("1.5.0")
+        ktlint("1.2.1").editorConfigOverride(
+            mapOf(
+                "ktlint_function_naming_ignore_when_annotated_with" to "Composable",
+                "ktlint_standard_backing-property-naming" to "disabled",
+                "max_line_length" to "120",
+            ),
+        )
         trimTrailingWhitespace()
         endWithNewline()
     }
     kotlinGradle {
         target("*.kts")
-        ktlint("1.5.0")
+        ktlint("1.2.1")
         trimTrailingWhitespace()
         endWithNewline()
     }
