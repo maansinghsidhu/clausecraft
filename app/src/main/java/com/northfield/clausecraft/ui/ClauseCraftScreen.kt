@@ -44,7 +44,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.ExperimentalComposeUiApi
@@ -54,6 +54,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.northfield.clausecraft.R
 import com.northfield.clausecraft.data.billing.BillingState
@@ -120,11 +121,11 @@ fun ClauseCraftScreen(
     onSyncNow: () -> Unit,
     onOpenPrivacyPolicy: () -> Unit,
 ) {
-    var showHeatmapSheet by remember { mutableStateOf(false) }
-    var showVaultSheet by remember { mutableStateOf(false) }
-    var showAiSheet by remember { mutableStateOf(false) }
-    var showPaywallSheet by remember { mutableStateOf(false) }
-    var showSettingsSheet by remember { mutableStateOf(false) }
+    var showHeatmapSheet by rememberSaveable { mutableStateOf(false) }
+    var showVaultSheet by rememberSaveable { mutableStateOf(false) }
+    var showAiSheet by rememberSaveable { mutableStateOf(false) }
+    var showPaywallSheet by rememberSaveable { mutableStateOf(false) }
+    var showSettingsSheet by rememberSaveable { mutableStateOf(false) }
 
     val isPro = billingState.tier == EntitlementTier.PRO
 
@@ -368,20 +369,24 @@ private fun StudioTopBar(
             modifier = Modifier
                 .fillMaxWidth()
                 .statusBarsPadding()
-                .padding(horizontal = 16.dp, vertical = 10.dp),
+                .padding(horizontal = 12.dp, vertical = 10.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            horizontalArrangement = Arrangement.spacedBy(2.dp),
         ) {
             Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = stringResource(R.string.app_name),
                     style = MaterialTheme.typography.headlineMedium,
                     color = MaterialTheme.colorScheme.primary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
                 Text(
                     text = "${activeScan.clientName} · ${activeScan.dealSafetyScore}/100",
                     style = MaterialTheme.typography.labelMedium.tabular(),
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
                 )
             }
 
@@ -411,7 +416,7 @@ private fun StudioTopBar(
 
             FilledTonalButton(
                 onClick = onOpenPaywall,
-                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
                 modifier = Modifier.testTag("btn_pro_pill"),
             ) {
                 Text(
@@ -422,6 +427,7 @@ private fun StudioTopBar(
                     },
                     style = MaterialTheme.typography.labelSmall,
                     fontWeight = FontWeight.Bold,
+                    maxLines = 1,
                 )
             }
 

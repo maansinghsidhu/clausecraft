@@ -3,9 +3,12 @@ package com.northfield.clausecraft.ui.components
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
@@ -30,7 +33,7 @@ import androidx.compose.ui.unit.dp
 import com.northfield.clausecraft.R
 import com.northfield.clausecraft.data.ai.AiRedlinePacket
 
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalComposeUiApi::class)
+@OptIn(ExperimentalMaterial3Api::class, ExperimentalComposeUiApi::class, ExperimentalLayoutApi::class)
 @Composable
 fun ProRedlinePacketSheet(
     isPro: Boolean,
@@ -152,13 +155,15 @@ fun ProRedlinePacketSheet(
                     RedlineBlock(title = "Revision Cap", body = packet.revisionCapClause)
                     RedlineBlock(title = "Net-Payment Addendum", body = packet.netPaymentAddendum)
 
-                    Row(
+                    FlowRow(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
                         FilledTonalButton(
                             onClick = onExportPdfMemo,
                             modifier = Modifier
+                                .widthIn(min = 140.dp)
                                 .weight(1f)
                                 .testTag("btn_export_pdf_memo"),
                         ) {
@@ -167,6 +172,7 @@ fun ProRedlinePacketSheet(
                         OutlinedButton(
                             onClick = onExportDocxMarkdown,
                             modifier = Modifier
+                                .widthIn(min = 140.dp)
                                 .weight(1f)
                                 .testTag("btn_export_docx_md"),
                         ) {

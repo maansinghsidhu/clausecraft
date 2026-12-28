@@ -1,0 +1,26 @@
+appId: com.northfield.clausecraft
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "text_deal_safety_score"
+- assertVisible:
+    id: "heatstrip_CL-01"
+- tapOn:
+    id: "heatstrip_CL-03"
+- scrollUntilVisible:
+    element:
+      id: "btn_copy_CL-03"
+    direction: DOWN
+    timeout: 15000
+- assertVisible:
+    id: "btn_copy_CL-03"
+- tapOn:
+    id: "btn_open_heatmap"
+- assertVisible:
+    id: "sheet_heatmap_title"
+- tapOn:
+    id: "preset_design"
+- tapOn:
+    id: "heatmap_tile_CL-01"
+- takeScreenshot: "maestro-artifacts/01-offline-scorecard"

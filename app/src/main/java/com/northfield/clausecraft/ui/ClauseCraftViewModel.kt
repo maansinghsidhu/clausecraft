@@ -109,6 +109,8 @@ class ClauseCraftViewModel internal constructor(
     private val eventsFlow = MutableSharedFlow<StudioUiEvent>(extraBufferCapacity = 8)
     val events: SharedFlow<StudioUiEvent> = eventsFlow.asSharedFlow()
 
+    var pendingSaveContent: String = ""
+
     init {
         billingRepository.startConnection()
         syncRepository.refreshSession()

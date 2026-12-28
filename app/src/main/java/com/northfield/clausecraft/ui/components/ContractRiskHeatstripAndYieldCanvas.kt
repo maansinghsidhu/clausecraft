@@ -118,7 +118,7 @@ fun ContractRiskHeatstrip(
                         .weight(1f)
                         .height(48.dp)
                         .clip(RoundedCornerShape(10.dp))
-                        .background(cellColor.copy(alpha = if (isSelected) 1f else 0.85f))
+                        .background(cellColor)
                         .border(
                             width = if (isSelected) 2.5.dp else 0.dp,
                             color = borderColor,
