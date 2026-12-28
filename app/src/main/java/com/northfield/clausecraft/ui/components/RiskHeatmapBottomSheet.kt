@@ -100,12 +100,15 @@ fun RiskHeatmapBottomSheet(
                     ) {
                         pair.forEach { finding ->
                             val (bg, fg) = when (finding.severity) {
-                                RiskSeverity.SAFE -> MaterialTheme.colorScheme.secondaryContainer to
-                                    MaterialTheme.colorScheme.onSecondaryContainer
-                                RiskSeverity.CAUTION -> MaterialTheme.colorScheme.tertiaryContainer to
-                                    MaterialTheme.colorScheme.onTertiaryContainer
-                                RiskSeverity.TRAP -> MaterialTheme.colorScheme.errorContainer to
-                                    MaterialTheme.colorScheme.onErrorContainer
+                                RiskSeverity.SAFE ->
+                                    MaterialTheme.colorScheme.secondaryContainer to
+                                        MaterialTheme.colorScheme.onSecondaryContainer
+                                RiskSeverity.CAUTION ->
+                                    MaterialTheme.colorScheme.tertiaryContainer to
+                                        MaterialTheme.colorScheme.onTertiaryContainer
+                                RiskSeverity.TRAP ->
+                                    MaterialTheme.colorScheme.errorContainer to
+                                        MaterialTheme.colorScheme.onErrorContainer
                             }
                             Surface(
                                 modifier = Modifier
