@@ -28,12 +28,13 @@ import kotlinx.coroutines.launch
 
 class MainActivity : AppCompatActivity() {
     private val viewModel: ClauseCraftViewModel by viewModels()
-    private var pendingSaveContent: String = ""
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        handleIncomingIntent(intent)
+        if (savedInstanceState == null) {
+            handleIncomingIntent(intent)
+        }
 
         setContent {
             ClauseCraftAppRoot()
@@ -72,12 +73,14 @@ class MainActivity : AppCompatActivity() {
         val createExportDoc = rememberLauncherForActivityResult(
             contract = ActivityResultContracts.CreateDocument("*/*"),
         ) { uri: Uri? ->
-            if (uri != null && pendingSaveContent.isNotEmpty()) {
+            val content = viewModel.pendingSaveContent
+            if (uri != null && content.isNotEmpty()) {
                 runCatching {
                     contentResolver.openOutputStream(uri)?.use { out ->
-                        out.write(pendingSaveContent.toByteArray(Charsets.UTF_8))
+                        out.write(content.toByteArray(Charsets.UTF_8))
                     }
                 }
+                viewModel.pendingSaveContent = ""
                 scope.launch {
                     snackbarHostState.showSnackbar(getString(R.string.vault_saved_snackbar))
                 }
@@ -91,7 +94,7 @@ class MainActivity : AppCompatActivity() {
                     is StudioUiEvent.ShareText -> sharePlainText(event.subject, event.text)
                     is StudioUiEvent.SharePdfUri -> sharePdf(event.uri, event.title)
                     is StudioUiEvent.SaveFileText -> {
-                        pendingSaveContent = event.content
+                        viewModel.pendingSaveContent = event.content
                         createExportDoc.launch(event.suggestedName)
                     }
                 }

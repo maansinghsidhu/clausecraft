@@ -1,0 +1,33 @@
+appId: com.northfield.clausecraft
+---
+- launchApp
+- assertVisible:
+    id: "text_effective_rate"
+- assertVisible:
+    id: "canvas_yield_curve"
+- scrollUntilVisible:
+    element:
+      id: "btn_rev_inc"
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    id: "btn_rev_inc"
+- tapOn:
+    id: "btn_rev_inc"
+- tapOn:
+    id: "btn_net_inc"
+- scrollUntilVisible:
+    element:
+      id: "chip_sample_balanced_msa"
+    direction: DOWN
+    timeout: 15000
+- tapOn:
+    id: "chip_sample_balanced_msa"
+- scrollUntilVisible:
+    element:
+      id: "text_deal_safety_score"
+    direction: UP
+    timeout: 15000
+- assertVisible:
+    id: "text_deal_grade"
+- takeScreenshot: "maestro-artifacts/02-revision-simulator"

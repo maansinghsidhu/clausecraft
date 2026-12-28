@@ -1,0 +1,46 @@
+appId: com.northfield.clausecraft
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "btn_pro_pill"
+- tapOn:
+    id: "btn_pro_pill"
+- assertVisible:
+    id: "sheet_paywall_title"
+- scrollUntilVisible:
+    element:
+      id: "switch_debug_pro_paywall"
+    direction: DOWN
+    timeout: 10000
+- tapOn:
+    id: "switch_debug_pro_paywall"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_paywall"
+    direction: UP
+    timeout: 10000
+- tapOn:
+    id: "btn_close_paywall"
+- extendedWaitUntil:
+    visible:
+      id: "btn_open_ai_packet"
+    timeout: 10000
+- tapOn:
+    id: "btn_open_ai_packet"
+- assertVisible:
+    id: "sheet_ai_title"
+- tapOn:
+    id: "btn_run_ai_redline"
+- extendedWaitUntil:
+    visible:
+      id: "badge_ai_mode"
+    timeout: 15000
+- scrollUntilVisible:
+    element:
+      id: "btn_export_pdf_memo"
+    direction: DOWN
+    timeout: 10000
+- assertVisible:
+    id: "btn_export_pdf_memo"
+- takeScreenshot: "maestro-artifacts/03-pro-ai-redline"

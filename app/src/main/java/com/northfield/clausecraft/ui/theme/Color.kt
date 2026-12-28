@@ -21,7 +21,7 @@ val StudioLightOnSecondary = Color(0xFF021A12)
 val StudioLightSecondaryContainer = Color(0xFFD1FAE5)
 val StudioLightOnSecondaryContainer = Color(0xFF064E3B)
 
-val StudioLightTertiary = Color(0xFFB45309)
+val StudioLightTertiary = Color(0xFF9A4206)
 val StudioLightOnTertiary = Color(0xFFFFFFFF)
 val StudioLightTertiaryContainer = Color(0xFFFEF3C7)
 val StudioLightOnTertiaryContainer = Color(0xFF78350F)

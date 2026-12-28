@@ -187,7 +187,16 @@ class BillingRepository(
             }
             fallback.copy(formattedPrice = price ?: fallback.formattedPrice)
         }
-        stateFlow.update { it.copy(plans = updated, status = BillingStatus.READY) }
+        stateFlow.update {
+            it.copy(
+                plans = updated,
+                status = if (it.status == BillingStatus.PENDING_PURCHASE) {
+                    it.status
+                } else {
+                    BillingStatus.READY
+                },
+            )
+        }
     }
 
     private fun queryPurchasesForType(productType: String) {

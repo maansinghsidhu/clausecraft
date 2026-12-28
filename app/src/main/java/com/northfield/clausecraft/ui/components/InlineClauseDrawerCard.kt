@@ -5,10 +5,13 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoFixHigh
@@ -48,6 +51,7 @@ fun pillarDisplayTitle(pillar: ClausePillar): String {
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun InlineClauseDrawerCard(
     finding: ClauseFinding,
@@ -205,13 +209,15 @@ fun InlineClauseDrawerCard(
                         }
                     }
 
-                    Row(
+                    FlowRow(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
                         OutlinedButton(
                             onClick = { onCopyCounterClause(finding.counterClause) },
                             modifier = Modifier
+                                .widthIn(min = 136.dp)
                                 .weight(1f)
                                 .testTag("btn_copy_${finding.clauseCode}"),
                         ) {
@@ -232,6 +238,7 @@ fun InlineClauseDrawerCard(
                                 contentColor = MaterialTheme.colorScheme.onPrimaryContainer,
                             ),
                             modifier = Modifier
+                                .widthIn(min = 136.dp)
                                 .weight(1f)
                                 .testTag("btn_ai_redline_${finding.clauseCode}"),
                         ) {

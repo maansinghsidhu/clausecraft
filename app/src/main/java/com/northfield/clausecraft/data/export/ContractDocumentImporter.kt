@@ -23,9 +23,7 @@ class ContractDocumentImporter(
     suspend fun importPdf(uri: Uri): Result<ImportedDocument> = withContext(Dispatchers.IO) {
         runCatching {
             val bytes = context.contentResolver.openInputStream(uri)?.use { stream ->
-                val raw = stream.readBytes()
-                require(raw.size <= MAX_PDF_BYTES) { "PDF exceeds 10 MB limit" }
-                raw
+                readBoundedBytes(stream, MAX_PDF_BYTES, "PDF exceeds 10 MB limit")
             } ?: error("Unable to open PDF")
 
             val extracted = extractReadablePdfStrings(bytes)
@@ -74,11 +72,29 @@ class ContractDocumentImporter(
 
     suspend fun importPlainTextFile(uri: Uri): Result<String> = withContext(Dispatchers.IO) {
         runCatching {
-            val bytes = context.contentResolver.openInputStream(uri)?.use { it.readBytes() }
-                ?: error("Unable to read file")
-            require(bytes.size <= MAX_TEXT_BYTES) { "Import exceeds 2 MB limit" }
+            val bytes = context.contentResolver.openInputStream(uri)?.use { stream ->
+                readBoundedBytes(stream, MAX_TEXT_BYTES, "Import exceeds 2 MB limit")
+            } ?: error("Unable to read file")
             bytes.toString(Charsets.UTF_8)
         }
+    }
+
+    private fun readBoundedBytes(
+        stream: java.io.InputStream,
+        maxBytes: Int,
+        limitMessage: String,
+    ): ByteArray {
+        val out = ByteArrayOutputStream()
+        val buffer = ByteArray(8192)
+        var total = 0
+        while (true) {
+            val read = stream.read(buffer)
+            if (read <= 0) break
+            total += read
+            require(total <= maxBytes) { limitMessage }
+            out.write(buffer, 0, read)
+        }
+        return out.toByteArray()
     }
 
     private fun renderFirstPdfPage(uri: Uri): Bitmap? {
